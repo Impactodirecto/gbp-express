@@ -1,0 +1,17 @@
+{
+  "name": "@gbp-express/connectors",
+  "version": "0.1.0",
+  "description": "API connectors for GBP Express",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.2"
+  },
+  "dependencies": {
+    "@gbp-express/shared": "0.1.0"
+  }
+}

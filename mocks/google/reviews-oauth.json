@@ -1,0 +1,34 @@
+{
+  "reviews": [
+    {
+      "reviewId": "12345",
+      "starRating": "FIVE",
+      "comment": "Excelente servicio y muy profesional. El personal es muy amable y el doctor es muy bueno.",
+      "createTime": "2023-06-10T10:30:00Z",
+      "updateTime": "2023-06-10T10:30:00Z",
+      "reviewer": {
+        "displayName": "Juan Pérez",
+        "profilePhotoUrl": "https://lh3.googleusercontent.com/..."
+      },
+      "reviewReply": {
+        "comment": "Gracias por tu comentario. Valoramos mucho tu opinión y esperamos verte de nuevo pronto.",
+        "updateTime": "2023-06-11T09:15:00Z"
+      }
+    },
+    {
+      "reviewId": "67890",
+      "starRating": "FOUR",
+      "comment": "Buena experiencia en general, aunque la espera fue un poco larga.",
+      "createTime": "2023-06-05T14:20:00Z",
+      "updateTime": "2023-06-05T14:20:00Z",
+      "reviewer": {
+        "displayName": "María García",
+        "profilePhotoUrl": "https://lh3.googleusercontent.com/..."
+      },
+      "reviewReply": {
+        "comment": "Agradecemos tu visita. Trabajaremos para mejorar nuestros tiempos de espera.",
+        "updateTime": "2023-06-06T11:30:00Z"
+      }
+    }
+  ]
+}

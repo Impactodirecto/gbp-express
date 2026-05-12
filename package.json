@@ -1,0 +1,30 @@
+{
+  "name": "gbp-express",
+  "version": "0.1.0",
+  "description": "Sistema local-first para optimización profesional de Google Business Profile",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run tauri:dev",
+    "build": "npm run tauri:build",
+    "tauri:dev": "cd apps/desktop && npm run tauri:dev",
+    "tauri:build": "cd apps/desktop && npm run tauri:build",
+    "build:packages": "npm run build -ws",
+    "test": "npm run test -ws",
+    "lint": "npm run lint -ws",
+    "format": "prettier --write \"**/*.{ts,tsx,rs,md}\"",
+    "prepare": "husky install"
+  },
+  "devDependencies": {
+    "husky": "^8.0.3",
+    "prettier": "^3.0.0"
+  },
+  "husky": {
+    "hooks": {
+      "pre-commit": "cd apps/desktop && npm run pre-commit"
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "status": "OK",
+  "result": {
+    "place_id": "ChIJrTLr-GyuEmsRBfyf1GD_M6E4",
+    "name": "Clínica Dental Roma",
+    "formatted_address": "Calle de la Paz 15, 28012 Madrid, España",
+    "formatted_phone_number": "+34 912 345 678",
+    "website": "https://clinicadentalroma.es",
+    "rating": 4.5,
+    "user_ratings_total": 42,
+    "reviews": [
+      {
+        "author_name": "Juan Pérez",
+        "author_url": "https://www.google.com/maps/contrib/...",
+        "language": "es",
+        "profile_photo_url": "https://lh3.googleusercontent.com/...",
+        "rating": 5,
+        "relative_time_description": "hace una semana",
+        "text": "Excelente servicio y muy profesional. El personal es muy amable y el doctor es muy bueno.",
+        "time": 1623456000
+      },
+      {
+        "author_name": "María García",
+        "author_url": "https://www.google.com/maps/contrib/...",
+        "language": "es",
+        "profile_photo_url": "https://lh3.googleusercontent.com/...",
+        "rating": 4,
+        "relative_time_description": "hace dos semanas",
+        "text": "Buena experiencia en general, aunque la espera fue un poco larga.",
+        "time": 1622851200
+      }
+    ]
+  }
+}

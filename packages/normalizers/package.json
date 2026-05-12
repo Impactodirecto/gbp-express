@@ -1,0 +1,17 @@
+{
+  "name": "@gbp-express/normalizers",
+  "version": "0.1.0",
+  "description": "Data normalizers for GBP Express",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.2"
+  },
+  "dependencies": {
+    "@gbp-express/shared": "0.1.0"
+  }
+}

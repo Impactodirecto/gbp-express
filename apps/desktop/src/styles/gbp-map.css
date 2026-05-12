@@ -1,0 +1,64 @@
+/* IMPACTO DIRECTO DIGITAL S.L. - Gbp Express
+   gbp-map.css - src/styles/gbp-map.css
+   [Estilos para el mapa Leaflet, marcadores y popups de GBP Express]
+*/
+
+/* Contenedor del mapa */
+.gbp-map-wrapper {
+  width: 100%;
+  height: 100%;
+  position: relative;
+}
+
+/* Marcador estándar */
+.gbp-marker {
+  width: 26px;
+  height: 26px;
+  background: transparent;
+  position: relative;
+  cursor: pointer;
+}
+
+.gbp-marker-dot {
+  width: 16px;
+  height: 16px;
+  background: #0078ff;
+  border-radius: 50%;
+  border: 3px solid white;
+  box-shadow: 0 0 4px rgba(0,0,0,0.3);
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* Popup general */
+.gbp-popup {
+  font-family: sans-serif;
+  line-height: 1.3;
+  font-size: 14px;
+}
+
+.gbp-popup img {
+  margin-top: 4px;
+  border-radius: 4px;
+}
+
+/* Cluster */
+.marker-cluster-small {
+  background-color: rgba(0, 120, 255, 0.6);
+}
+
+.marker-cluster-medium {
+  background-color: rgba(0, 120, 255, 0.7);
+}
+
+.marker-cluster-large {
+  background-color: rgba(0, 120, 255, 0.8);
+}
+
+.marker-cluster div {
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 50%;
+  border: 2px solid #0078ff;
+}

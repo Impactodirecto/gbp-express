@@ -1,0 +1,30 @@
+// vite.config.ts
+import { defineConfig } from "file:///D:/Mis%20Documentos/AGENCIA%20IMPACTO%20DIRECTO/Impacto%20Directo/ISLL-GBP%20EXPRESS/FASE%201/APP%20ESCRITORIO%20GBP%20EXPRESS%20-%20TAURI/gbp-express/node_modules/vite/dist/node/index.js";
+import react from "file:///D:/Mis%20Documentos/AGENCIA%20IMPACTO%20DIRECTO/Impacto%20Directo/ISLL-GBP%20EXPRESS/FASE%201/APP%20ESCRITORIO%20GBP%20EXPRESS%20-%20TAURI/gbp-express/node_modules/@vitejs/plugin-react/dist/index.js";
+import path from "path";
+import tailwindcss from "file:///D:/Mis%20Documentos/AGENCIA%20IMPACTO%20DIRECTO/Impacto%20Directo/ISLL-GBP%20EXPRESS/FASE%201/APP%20ESCRITORIO%20GBP%20EXPRESS%20-%20TAURI/gbp-express/node_modules/tailwindcss/lib/index.js";
+import autoprefixer from "file:///D:/Mis%20Documentos/AGENCIA%20IMPACTO%20DIRECTO/Impacto%20Directo/ISLL-GBP%20EXPRESS/FASE%201/APP%20ESCRITORIO%20GBP%20EXPRESS%20-%20TAURI/gbp-express/node_modules/autoprefixer/lib/autoprefixer.js";
+var __vite_injected_original_dirname = "D:\\Mis Documentos\\AGENCIA IMPACTO DIRECTO\\Impacto Directo\\ISLL-GBP EXPRESS\\FASE 1\\APP ESCRITORIO GBP EXPRESS - TAURI\\gbp-express\\apps\\desktop";
+var vite_config_default = defineConfig({
+  plugins: [react()],
+  css: {
+    postcss: {
+      plugins: [
+        tailwindcss,
+        autoprefixer
+      ]
+    }
+  },
+  resolve: {
+    alias: {
+      "@": path.resolve(__vite_injected_original_dirname, "src"),
+      "@components": path.resolve(__vite_injected_original_dirname, "src/components"),
+      "@pages": path.resolve(__vite_injected_original_dirname, "src/pages"),
+      "@styles": path.resolve(__vite_injected_original_dirname, "src/styles")
+    }
+  }
+});
+export {
+  vite_config_default as default
+};
+//# sourceMappingURL=data:application/json;base64,ewogICJ2ZXJzaW9uIjogMywKICAic291cmNlcyI6IFsidml0ZS5jb25maWcudHMiXSwKICAic291cmNlc0NvbnRlbnQiOiBbImNvbnN0IF9fdml0ZV9pbmplY3RlZF9vcmlnaW5hbF9kaXJuYW1lID0gXCJEOlxcXFxNaXMgRG9jdW1lbnRvc1xcXFxBR0VOQ0lBIElNUEFDVE8gRElSRUNUT1xcXFxJbXBhY3RvIERpcmVjdG9cXFxcSVNMTC1HQlAgRVhQUkVTU1xcXFxGQVNFIDFcXFxcQVBQIEVTQ1JJVE9SSU8gR0JQIEVYUFJFU1MgLSBUQVVSSVxcXFxnYnAtZXhwcmVzc1xcXFxhcHBzXFxcXGRlc2t0b3BcIjtjb25zdCBfX3ZpdGVfaW5qZWN0ZWRfb3JpZ2luYWxfZmlsZW5hbWUgPSBcIkQ6XFxcXE1pcyBEb2N1bWVudG9zXFxcXEFHRU5DSUEgSU1QQUNUTyBESVJFQ1RPXFxcXEltcGFjdG8gRGlyZWN0b1xcXFxJU0xMLUdCUCBFWFBSRVNTXFxcXEZBU0UgMVxcXFxBUFAgRVNDUklUT1JJTyBHQlAgRVhQUkVTUyAtIFRBVVJJXFxcXGdicC1leHByZXNzXFxcXGFwcHNcXFxcZGVza3RvcFxcXFx2aXRlLmNvbmZpZy50c1wiO2NvbnN0IF9fdml0ZV9pbmplY3RlZF9vcmlnaW5hbF9pbXBvcnRfbWV0YV91cmwgPSBcImZpbGU6Ly8vRDovTWlzJTIwRG9jdW1lbnRvcy9BR0VOQ0lBJTIwSU1QQUNUTyUyMERJUkVDVE8vSW1wYWN0byUyMERpcmVjdG8vSVNMTC1HQlAlMjBFWFBSRVNTL0ZBU0UlMjAxL0FQUCUyMEVTQ1JJVE9SSU8lMjBHQlAlMjBFWFBSRVNTJTIwLSUyMFRBVVJJL2dicC1leHByZXNzL2FwcHMvZGVza3RvcC92aXRlLmNvbmZpZy50c1wiO2ltcG9ydCB7IGRlZmluZUNvbmZpZyB9IGZyb20gJ3ZpdGUnXG5pbXBvcnQgcmVhY3QgZnJvbSAnQHZpdGVqcy9wbHVnaW4tcmVhY3QnXG5pbXBvcnQgcGF0aCBmcm9tICdwYXRoJ1xuaW1wb3J0IHRhaWx3aW5kY3NzIGZyb20gJ3RhaWx3aW5kY3NzJ1xuaW1wb3J0IGF1dG9wcmVmaXhlciBmcm9tICdhdXRvcHJlZml4ZXInXG5cbmV4cG9ydCBkZWZhdWx0IGRlZmluZUNvbmZpZyh7XG4gIHBsdWdpbnM6IFtyZWFjdCgpXSxcblxuICBjc3M6IHtcbiAgICBwb3N0Y3NzOiB7XG4gICAgICBwbHVnaW5zOiBbXG4gICAgICAgIHRhaWx3aW5kY3NzLFxuICAgICAgICBhdXRvcHJlZml4ZXJcbiAgICAgIF1cbiAgICB9XG4gIH0sXG5cbiAgcmVzb2x2ZToge1xuICAgIGFsaWFzOiB7XG4gICAgICAnQCc6IHBhdGgucmVzb2x2ZShfX2Rpcm5hbWUsICdzcmMnKSxcbiAgICAgICdAY29tcG9uZW50cyc6IHBhdGgucmVzb2x2ZShfX2Rpcm5hbWUsICdzcmMvY29tcG9uZW50cycpLFxuICAgICAgJ0BwYWdlcyc6IHBhdGgucmVzb2x2ZShfX2Rpcm5hbWUsICdzcmMvcGFnZXMnKSxcbiAgICAgICdAc3R5bGVzJzogcGF0aC5yZXNvbHZlKF9fZGlybmFtZSwgJ3NyYy9zdHlsZXMnKSxcbiAgICB9XG4gIH1cbn0pXG4iXSwKICAibWFwcGluZ3MiOiAiO0FBQW1vQixTQUFTLG9CQUFvQjtBQUNocUIsT0FBTyxXQUFXO0FBQ2xCLE9BQU8sVUFBVTtBQUNqQixPQUFPLGlCQUFpQjtBQUN4QixPQUFPLGtCQUFrQjtBQUp6QixJQUFNLG1DQUFtQztBQU16QyxJQUFPLHNCQUFRLGFBQWE7QUFBQSxFQUMxQixTQUFTLENBQUMsTUFBTSxDQUFDO0FBQUEsRUFFakIsS0FBSztBQUFBLElBQ0gsU0FBUztBQUFBLE1BQ1AsU0FBUztBQUFBLFFBQ1A7QUFBQSxRQUNBO0FBQUEsTUFDRjtBQUFBLElBQ0Y7QUFBQSxFQUNGO0FBQUEsRUFFQSxTQUFTO0FBQUEsSUFDUCxPQUFPO0FBQUEsTUFDTCxLQUFLLEtBQUssUUFBUSxrQ0FBVyxLQUFLO0FBQUEsTUFDbEMsZUFBZSxLQUFLLFFBQVEsa0NBQVcsZ0JBQWdCO0FBQUEsTUFDdkQsVUFBVSxLQUFLLFFBQVEsa0NBQVcsV0FBVztBQUFBLE1BQzdDLFdBQVcsS0FBSyxRQUFRLGtDQUFXLFlBQVk7QUFBQSxJQUNqRDtBQUFBLEVBQ0Y7QUFDRixDQUFDOyIsCiAgIm5hbWVzIjogW10KfQo=

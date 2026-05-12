@@ -1,0 +1,22 @@
+/* IMPACTO DIRECTO DIGITAL S.L. - Gbp Express */
+/* index.css - src/index.css */
+/* Ajuste global de altura + carga correcta de Leaflet + Tailwind */
+
+/* IMPORT OBLIGATORIO PARA QUE LEAFLET PINTE */
+@import 'leaflet/dist/leaflet.css';
+
+/* IMPORTS TAILWIND */
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+/* App global */
+@import './App.css';
+
+/* Altura completa necesaria */
+html, body, #root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}

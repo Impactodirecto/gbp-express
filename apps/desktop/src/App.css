@@ -1,0 +1,273 @@
+html, body, #root {
+  height: 100%;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+}
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c5c5c5;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #a8a8a8;
+}
+
+/* Animations */
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
+
+/* Custom components */
+.btn {
+/*    */
+}
+
+.btn-secondary {
+/*    */
+}
+
+.btn-danger {
+/*    */
+}
+
+.card {
+/*    */
+}
+
+.card-header {
+/*    */
+}
+
+.card-body {
+/*    */
+}
+
+.form-input {
+/*    */
+}
+
+.form-textarea {
+/*    */
+}
+
+.text-success {
+/*    */
+}
+
+.text-warning {
+/*    */
+}
+
+.text-danger {
+/*    */
+}
+
+.bg-success {
+/*    */
+}
+
+.bg-warning {
+/*    */
+}
+
+.bg-danger {
+/*    */
+}
+
+/* Score indicators */
+.score-high {
+/*    */
+}
+
+.score-medium {
+/*    */
+}
+
+.score-low {
+/*    */
+}
+
+/* Layout utilities */
+.content-container {
+/*    */
+}
+
+.content-wrapper {
+/*    */
+}
+
+/* Loading states */
+.loading-spinner {
+/*    */
+}
+
+.loading-overlay {
+/*    */
+}
+
+/* Responsive utilities */
+@media (max-width: 640px) {
+  .mobile-full-width {
+/*      */
+  }
+}
+
+/* Print styles */
+@media print {
+  .no-print {
+/*      */
+  }
+  
+  .print-break-before {
+    page-break-before: always;
+  }
+  
+  .print-break-after {
+    page-break-after: always;
+  }
+}
+
+/* Custom transitions */
+.transition-all {
+    
+}
+
+/* Focus styles */
+.focus-ring {
+/*    */
+}
+
+/* Badge styles */
+.badge {
+/*    */
+}
+
+.badge-success {
+/*    */
+}
+
+.badge-warning {
+/*    */
+}
+
+.badge-danger {
+/*    */
+}
+
+/* Table styles */
+.table-container {
+/*    */
+}
+
+.table {
+/*    */
+}
+
+.table th {
+/*    */
+}
+
+.table td {
+/*    */
+}
+
+/* Status indicators */
+.status-indicator {
+/*    */
+}
+
+.status-active {
+/*    */
+}
+
+.status-inactive {
+/*    */
+}
+
+.status-pending {
+/*    */
+}
+
+/* Chart containers */
+.chart-container {
+/*    */
+}
+
+/* Utility classes */
+.text-truncate {
+/*    */
+}
+
+.text-break {
+/*    */
+}
+
+.no-wrap {
+/*    */
+}
+
+/* Custom animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(10px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.slide-in {
+  animation: slideIn 0.3s ease-out;
+}
+
+/* Accessibility improvements */
+.sr-only {
+/*    */
+}
+
+.focus-visible\:ring-2:focus-visible {
+/*    */
+}
+
+/* Dark mode support (placeholder for future implementation) */
+@media (prefers-color-scheme: dark) {
+  /* Dark mode styles will be added here when implementing dark theme */
+}

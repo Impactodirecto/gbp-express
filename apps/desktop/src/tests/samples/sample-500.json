@@ -1,0 +1,3502 @@
+[
+  {
+    "id": "biz_1",
+    "name": "Negocio 1",
+    "lat": 4.604434135707787,
+    "lng": -74.07487434235378,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_2",
+    "name": "Negocio 2",
+    "lat": 4.573169821173441,
+    "lng": -74.10743040049852,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_3",
+    "name": "Negocio 3",
+    "lat": 4.550558887675592,
+    "lng": -74.0648122867745,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_4",
+    "name": "Negocio 4",
+    "lat": 4.6040767923903,
+    "lng": -74.05574710319398,
+    "category": "salud"
+  },
+  {
+    "id": "biz_5",
+    "name": "Negocio 5",
+    "lat": 4.5662899075627115,
+    "lng": -74.11924370811985,
+    "category": "salud"
+  },
+  {
+    "id": "biz_6",
+    "name": "Negocio 6",
+    "lat": 4.626505339898527,
+    "lng": -74.14587602223756,
+    "category": "comida"
+  },
+  {
+    "id": "biz_7",
+    "name": "Negocio 7",
+    "lat": 4.625323030374105,
+    "lng": -74.07881292715797,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_8",
+    "name": "Negocio 8",
+    "lat": 4.599278079787972,
+    "lng": -74.14739083936765,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_9",
+    "name": "Negocio 9",
+    "lat": 4.598673808980301,
+    "lng": -74.10535721199973,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_10",
+    "name": "Negocio 10",
+    "lat": 4.574735357089109,
+    "lng": -74.11051321981424,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_11",
+    "name": "Negocio 11",
+    "lat": 4.595935530300395,
+    "lng": -74.14495009220387,
+    "category": "moda"
+  },
+  {
+    "id": "biz_12",
+    "name": "Negocio 12",
+    "lat": 4.550720464358756,
+    "lng": -74.14537123546482,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_13",
+    "name": "Negocio 13",
+    "lat": 4.560986927874834,
+    "lng": -74.07792935385984,
+    "category": "salud"
+  },
+  {
+    "id": "biz_14",
+    "name": "Negocio 14",
+    "lat": 4.602670581268186,
+    "lng": -74.05055995145314,
+    "category": "moda"
+  },
+  {
+    "id": "biz_15",
+    "name": "Negocio 15",
+    "lat": 4.63495157804968,
+    "lng": -74.10303822336782,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_16",
+    "name": "Negocio 16",
+    "lat": 4.611961560801483,
+    "lng": -74.09969052622553,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_17",
+    "name": "Negocio 17",
+    "lat": 4.63168715525071,
+    "lng": -74.13845416750952,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_18",
+    "name": "Negocio 18",
+    "lat": 4.644295796028351,
+    "lng": -74.1267043043699,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_19",
+    "name": "Negocio 19",
+    "lat": 4.5820464254604625,
+    "lng": -74.13425592103067,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_20",
+    "name": "Negocio 20",
+    "lat": 4.605213091787025,
+    "lng": -74.07612743075059,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_21",
+    "name": "Negocio 21",
+    "lat": 4.647266948819533,
+    "lng": -74.14630048607152,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_22",
+    "name": "Negocio 22",
+    "lat": 4.644691248928727,
+    "lng": -74.0680215418141,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_23",
+    "name": "Negocio 23",
+    "lat": 4.580276764718902,
+    "lng": -74.12002175421931,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_24",
+    "name": "Negocio 24",
+    "lat": 4.608410755391115,
+    "lng": -74.0730127362021,
+    "category": "salud"
+  },
+  {
+    "id": "biz_25",
+    "name": "Negocio 25",
+    "lat": 4.600037144954738,
+    "lng": -74.06524959894809,
+    "category": "comida"
+  },
+  {
+    "id": "biz_26",
+    "name": "Negocio 26",
+    "lat": 4.607991805719068,
+    "lng": -74.13142056802296,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_27",
+    "name": "Negocio 27",
+    "lat": 4.576262047587475,
+    "lng": -74.1487547268534,
+    "category": "salud"
+  },
+  {
+    "id": "biz_28",
+    "name": "Negocio 28",
+    "lat": 4.552062794745606,
+    "lng": -74.13756129894222,
+    "category": "comida"
+  },
+  {
+    "id": "biz_29",
+    "name": "Negocio 29",
+    "lat": 4.586958090383475,
+    "lng": -74.12570588055537,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_30",
+    "name": "Negocio 30",
+    "lat": 4.568220550845455,
+    "lng": -74.09585503184529,
+    "category": "salud"
+  },
+  {
+    "id": "biz_31",
+    "name": "Negocio 31",
+    "lat": 4.649885652224254,
+    "lng": -74.10157338225646,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_32",
+    "name": "Negocio 32",
+    "lat": 4.569637571018381,
+    "lng": -74.14792079158038,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_33",
+    "name": "Negocio 33",
+    "lat": 4.581943997894675,
+    "lng": -74.05235297382363,
+    "category": "salud"
+  },
+  {
+    "id": "biz_34",
+    "name": "Negocio 34",
+    "lat": 4.642119701453614,
+    "lng": -74.08998300111547,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_35",
+    "name": "Negocio 35",
+    "lat": 4.638633953775964,
+    "lng": -74.09673686036473,
+    "category": "salud"
+  },
+  {
+    "id": "biz_36",
+    "name": "Negocio 36",
+    "lat": 4.600283368818234,
+    "lng": -74.10944801138206,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_37",
+    "name": "Negocio 37",
+    "lat": 4.640733216957795,
+    "lng": -74.07129603271275,
+    "category": "moda"
+  },
+  {
+    "id": "biz_38",
+    "name": "Negocio 38",
+    "lat": 4.628154825194814,
+    "lng": -74.07583833189864,
+    "category": "salud"
+  },
+  {
+    "id": "biz_39",
+    "name": "Negocio 39",
+    "lat": 4.582132257804524,
+    "lng": -74.09490401638821,
+    "category": "moda"
+  },
+  {
+    "id": "biz_40",
+    "name": "Negocio 40",
+    "lat": 4.583347571285868,
+    "lng": -74.05496180699676,
+    "category": "salud"
+  },
+  {
+    "id": "biz_41",
+    "name": "Negocio 41",
+    "lat": 4.627670819841132,
+    "lng": -74.08214686188676,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_42",
+    "name": "Negocio 42",
+    "lat": 4.643883659835592,
+    "lng": -74.09235542951048,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_43",
+    "name": "Negocio 43",
+    "lat": 4.593146582769482,
+    "lng": -74.08499123433856,
+    "category": "salud"
+  },
+  {
+    "id": "biz_44",
+    "name": "Negocio 44",
+    "lat": 4.589874149023627,
+    "lng": -74.0633985750089,
+    "category": "comida"
+  },
+  {
+    "id": "biz_45",
+    "name": "Negocio 45",
+    "lat": 4.550554632590541,
+    "lng": -74.13311449276637,
+    "category": "moda"
+  },
+  {
+    "id": "biz_46",
+    "name": "Negocio 46",
+    "lat": 4.585406179039198,
+    "lng": -74.08341993016869,
+    "category": "salud"
+  },
+  {
+    "id": "biz_47",
+    "name": "Negocio 47",
+    "lat": 4.59316114715148,
+    "lng": -74.06063521802832,
+    "category": "moda"
+  },
+  {
+    "id": "biz_48",
+    "name": "Negocio 48",
+    "lat": 4.648937784912032,
+    "lng": -74.0923598703046,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_49",
+    "name": "Negocio 49",
+    "lat": 4.5940648772060655,
+    "lng": -74.14371066898669,
+    "category": "salud"
+  },
+  {
+    "id": "biz_50",
+    "name": "Negocio 50",
+    "lat": 4.557814665592334,
+    "lng": -74.06087349217596,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_51",
+    "name": "Negocio 51",
+    "lat": 4.554240255581633,
+    "lng": -74.13507987665284,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_52",
+    "name": "Negocio 52",
+    "lat": 4.556642214349255,
+    "lng": -74.11197179460798,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_53",
+    "name": "Negocio 53",
+    "lat": 4.637598634520504,
+    "lng": -74.14681747586926,
+    "category": "moda"
+  },
+  {
+    "id": "biz_54",
+    "name": "Negocio 54",
+    "lat": 4.612803357269491,
+    "lng": -74.0504425105999,
+    "category": "moda"
+  },
+  {
+    "id": "biz_55",
+    "name": "Negocio 55",
+    "lat": 4.647120177274947,
+    "lng": -74.127320120428,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_56",
+    "name": "Negocio 56",
+    "lat": 4.634810837825586,
+    "lng": -74.12420120527727,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_57",
+    "name": "Negocio 57",
+    "lat": 4.565858780022651,
+    "lng": -74.08972792348311,
+    "category": "moda"
+  },
+  {
+    "id": "biz_58",
+    "name": "Negocio 58",
+    "lat": 4.58479759889965,
+    "lng": -74.10147316697015,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_59",
+    "name": "Negocio 59",
+    "lat": 4.591560894516358,
+    "lng": -74.13493456993741,
+    "category": "comida"
+  },
+  {
+    "id": "biz_60",
+    "name": "Negocio 60",
+    "lat": 4.5911847158107175,
+    "lng": -74.0656589427508,
+    "category": "moda"
+  },
+  {
+    "id": "biz_61",
+    "name": "Negocio 61",
+    "lat": 4.550547827833342,
+    "lng": -74.1321302669375,
+    "category": "moda"
+  },
+  {
+    "id": "biz_62",
+    "name": "Negocio 62",
+    "lat": 4.586717505567851,
+    "lng": -74.05496074841537,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_63",
+    "name": "Negocio 63",
+    "lat": 4.613364659041379,
+    "lng": -74.08362488145337,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_64",
+    "name": "Negocio 64",
+    "lat": 4.5827162796887455,
+    "lng": -74.10934509386047,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_65",
+    "name": "Negocio 65",
+    "lat": 4.61071963015727,
+    "lng": -74.05469721047487,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_66",
+    "name": "Negocio 66",
+    "lat": 4.5573421342970555,
+    "lng": -74.10879077576269,
+    "category": "moda"
+  },
+  {
+    "id": "biz_67",
+    "name": "Negocio 67",
+    "lat": 4.632813208337571,
+    "lng": -74.0786921536266,
+    "category": "moda"
+  },
+  {
+    "id": "biz_68",
+    "name": "Negocio 68",
+    "lat": 4.583286466882761,
+    "lng": -74.14658452833545,
+    "category": "moda"
+  },
+  {
+    "id": "biz_69",
+    "name": "Negocio 69",
+    "lat": 4.6292862903903025,
+    "lng": -74.06609738137183,
+    "category": "salud"
+  },
+  {
+    "id": "biz_70",
+    "name": "Negocio 70",
+    "lat": 4.621253618777586,
+    "lng": -74.11859410677731,
+    "category": "comida"
+  },
+  {
+    "id": "biz_71",
+    "name": "Negocio 71",
+    "lat": 4.582125117358143,
+    "lng": -74.10648714205453,
+    "category": "moda"
+  },
+  {
+    "id": "biz_72",
+    "name": "Negocio 72",
+    "lat": 4.587254380146779,
+    "lng": -74.09079376379282,
+    "category": "comida"
+  },
+  {
+    "id": "biz_73",
+    "name": "Negocio 73",
+    "lat": 4.550519032693935,
+    "lng": -74.05388739110647,
+    "category": "moda"
+  },
+  {
+    "id": "biz_74",
+    "name": "Negocio 74",
+    "lat": 4.615646251584866,
+    "lng": -74.1049835777145,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_75",
+    "name": "Negocio 75",
+    "lat": 4.5766557974399715,
+    "lng": -74.06828396351612,
+    "category": "comida"
+  },
+  {
+    "id": "biz_76",
+    "name": "Negocio 76",
+    "lat": 4.561627922580626,
+    "lng": -74.05183696809827,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_77",
+    "name": "Negocio 77",
+    "lat": 4.600915658753187,
+    "lng": -74.05139440284746,
+    "category": "salud"
+  },
+  {
+    "id": "biz_78",
+    "name": "Negocio 78",
+    "lat": 4.642775091299394,
+    "lng": -74.10097989765897,
+    "category": "comida"
+  },
+  {
+    "id": "biz_79",
+    "name": "Negocio 79",
+    "lat": 4.57578937063843,
+    "lng": -74.08926369159597,
+    "category": "moda"
+  },
+  {
+    "id": "biz_80",
+    "name": "Negocio 80",
+    "lat": 4.580650067765408,
+    "lng": -74.08980231246758,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_81",
+    "name": "Negocio 81",
+    "lat": 4.614070221499009,
+    "lng": -74.06798085039215,
+    "category": "salud"
+  },
+  {
+    "id": "biz_82",
+    "name": "Negocio 82",
+    "lat": 4.629255062469107,
+    "lng": -74.09074945724969,
+    "category": "moda"
+  },
+  {
+    "id": "biz_83",
+    "name": "Negocio 83",
+    "lat": 4.567552785866618,
+    "lng": -74.13439989285533,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_84",
+    "name": "Negocio 84",
+    "lat": 4.59668939310659,
+    "lng": -74.09118116371455,
+    "category": "moda"
+  },
+  {
+    "id": "biz_85",
+    "name": "Negocio 85",
+    "lat": 4.560508792069915,
+    "lng": -74.12231417227336,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_86",
+    "name": "Negocio 86",
+    "lat": 4.626225015245524,
+    "lng": -74.11201152848054,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_87",
+    "name": "Negocio 87",
+    "lat": 4.574650511792412,
+    "lng": -74.06726750734227,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_88",
+    "name": "Negocio 88",
+    "lat": 4.601327085911067,
+    "lng": -74.10437449589772,
+    "category": "salud"
+  },
+  {
+    "id": "biz_89",
+    "name": "Negocio 89",
+    "lat": 4.621591167709412,
+    "lng": -74.10822207379276,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_90",
+    "name": "Negocio 90",
+    "lat": 4.59697266207009,
+    "lng": -74.05575500841738,
+    "category": "comida"
+  },
+  {
+    "id": "biz_91",
+    "name": "Negocio 91",
+    "lat": 4.601459210874713,
+    "lng": -74.14825552031984,
+    "category": "salud"
+  },
+  {
+    "id": "biz_92",
+    "name": "Negocio 92",
+    "lat": 4.597028134074428,
+    "lng": -74.07390279660224,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_93",
+    "name": "Negocio 93",
+    "lat": 4.599133705919655,
+    "lng": -74.11722617831872,
+    "category": "moda"
+  },
+  {
+    "id": "biz_94",
+    "name": "Negocio 94",
+    "lat": 4.635571829834993,
+    "lng": -74.13892384680292,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_95",
+    "name": "Negocio 95",
+    "lat": 4.617690311863128,
+    "lng": -74.14285398849246,
+    "category": "salud"
+  },
+  {
+    "id": "biz_96",
+    "name": "Negocio 96",
+    "lat": 4.580614303405922,
+    "lng": -74.09477303657953,
+    "category": "moda"
+  },
+  {
+    "id": "biz_97",
+    "name": "Negocio 97",
+    "lat": 4.595630646968349,
+    "lng": -74.1395224386047,
+    "category": "moda"
+  },
+  {
+    "id": "biz_98",
+    "name": "Negocio 98",
+    "lat": 4.619880490764089,
+    "lng": -74.08237706685857,
+    "category": "moda"
+  },
+  {
+    "id": "biz_99",
+    "name": "Negocio 99",
+    "lat": 4.569928149122838,
+    "lng": -74.06072641581625,
+    "category": "moda"
+  },
+  {
+    "id": "biz_100",
+    "name": "Negocio 100",
+    "lat": 4.6434218519461155,
+    "lng": -74.09265528300517,
+    "category": "salud"
+  },
+  {
+    "id": "biz_101",
+    "name": "Negocio 101",
+    "lat": 4.633930324109104,
+    "lng": -74.11611639086543,
+    "category": "comida"
+  },
+  {
+    "id": "biz_102",
+    "name": "Negocio 102",
+    "lat": 4.615289817185398,
+    "lng": -74.07567679606646,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_103",
+    "name": "Negocio 103",
+    "lat": 4.624258773009151,
+    "lng": -74.11547025769492,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_104",
+    "name": "Negocio 104",
+    "lat": 4.629832025235147,
+    "lng": -74.09637414855389,
+    "category": "salud"
+  },
+  {
+    "id": "biz_105",
+    "name": "Negocio 105",
+    "lat": 4.611445852354916,
+    "lng": -74.11659665762105,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_106",
+    "name": "Negocio 106",
+    "lat": 4.59947220170338,
+    "lng": -74.11660681883275,
+    "category": "salud"
+  },
+  {
+    "id": "biz_107",
+    "name": "Negocio 107",
+    "lat": 4.586759837057911,
+    "lng": -74.14778581927276,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_108",
+    "name": "Negocio 108",
+    "lat": 4.645253733065973,
+    "lng": -74.11046035366704,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_109",
+    "name": "Negocio 109",
+    "lat": 4.594486491526035,
+    "lng": -74.10448331298934,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_110",
+    "name": "Negocio 110",
+    "lat": 4.598528639323733,
+    "lng": -74.13377990652495,
+    "category": "moda"
+  },
+  {
+    "id": "biz_111",
+    "name": "Negocio 111",
+    "lat": 4.604319921261072,
+    "lng": -74.14225973519953,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_112",
+    "name": "Negocio 112",
+    "lat": 4.607838662889988,
+    "lng": -74.13246630965827,
+    "category": "comida"
+  },
+  {
+    "id": "biz_113",
+    "name": "Negocio 113",
+    "lat": 4.594421248884512,
+    "lng": -74.06269178970673,
+    "category": "comida"
+  },
+  {
+    "id": "biz_114",
+    "name": "Negocio 114",
+    "lat": 4.556552527776535,
+    "lng": -74.07175629393754,
+    "category": "moda"
+  },
+  {
+    "id": "biz_115",
+    "name": "Negocio 115",
+    "lat": 4.581164281015294,
+    "lng": -74.06837459474727,
+    "category": "moda"
+  },
+  {
+    "id": "biz_116",
+    "name": "Negocio 116",
+    "lat": 4.580634872995047,
+    "lng": -74.14375816922772,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_117",
+    "name": "Negocio 117",
+    "lat": 4.556653561222626,
+    "lng": -74.09782642567711,
+    "category": "comida"
+  },
+  {
+    "id": "biz_118",
+    "name": "Negocio 118",
+    "lat": 4.622563840292708,
+    "lng": -74.09084709815879,
+    "category": "moda"
+  },
+  {
+    "id": "biz_119",
+    "name": "Negocio 119",
+    "lat": 4.581512321474864,
+    "lng": -74.06690002246371,
+    "category": "comida"
+  },
+  {
+    "id": "biz_120",
+    "name": "Negocio 120",
+    "lat": 4.591807849060649,
+    "lng": -74.0572437087131,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_121",
+    "name": "Negocio 121",
+    "lat": 4.57811527938507,
+    "lng": -74.14943153265006,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_122",
+    "name": "Negocio 122",
+    "lat": 4.580985774631843,
+    "lng": -74.14756070169841,
+    "category": "comida"
+  },
+  {
+    "id": "biz_123",
+    "name": "Negocio 123",
+    "lat": 4.619875177673266,
+    "lng": -74.11322438835325,
+    "category": "moda"
+  },
+  {
+    "id": "biz_124",
+    "name": "Negocio 124",
+    "lat": 4.632089083191193,
+    "lng": -74.14450976594928,
+    "category": "moda"
+  },
+  {
+    "id": "biz_125",
+    "name": "Negocio 125",
+    "lat": 4.559476873419288,
+    "lng": -74.05458185405905,
+    "category": "comida"
+  },
+  {
+    "id": "biz_126",
+    "name": "Negocio 126",
+    "lat": 4.58232090050213,
+    "lng": -74.13433695465956,
+    "category": "comida"
+  },
+  {
+    "id": "biz_127",
+    "name": "Negocio 127",
+    "lat": 4.621033615422176,
+    "lng": -74.120839561081,
+    "category": "moda"
+  },
+  {
+    "id": "biz_128",
+    "name": "Negocio 128",
+    "lat": 4.6082800641960855,
+    "lng": -74.0884733919281,
+    "category": "comida"
+  },
+  {
+    "id": "biz_129",
+    "name": "Negocio 129",
+    "lat": 4.636536039323627,
+    "lng": -74.06492681357251,
+    "category": "salud"
+  },
+  {
+    "id": "biz_130",
+    "name": "Negocio 130",
+    "lat": 4.643491834847437,
+    "lng": -74.05519041256343,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_131",
+    "name": "Negocio 131",
+    "lat": 4.642223638794635,
+    "lng": -74.0656389869771,
+    "category": "moda"
+  },
+  {
+    "id": "biz_132",
+    "name": "Negocio 132",
+    "lat": 4.576160662597437,
+    "lng": -74.1261482057387,
+    "category": "comida"
+  },
+  {
+    "id": "biz_133",
+    "name": "Negocio 133",
+    "lat": 4.617499382394456,
+    "lng": -74.08482044875856,
+    "category": "comida"
+  },
+  {
+    "id": "biz_134",
+    "name": "Negocio 134",
+    "lat": 4.5598873938745585,
+    "lng": -74.05122871488899,
+    "category": "comida"
+  },
+  {
+    "id": "biz_135",
+    "name": "Negocio 135",
+    "lat": 4.595078653420307,
+    "lng": -74.05151416630436,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_136",
+    "name": "Negocio 136",
+    "lat": 4.643795911807905,
+    "lng": -74.056144770198,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_137",
+    "name": "Negocio 137",
+    "lat": 4.60047243720191,
+    "lng": -74.062836923785,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_138",
+    "name": "Negocio 138",
+    "lat": 4.563150984367713,
+    "lng": -74.1305889677119,
+    "category": "comida"
+  },
+  {
+    "id": "biz_139",
+    "name": "Negocio 139",
+    "lat": 4.6389826040718605,
+    "lng": -74.12446425366511,
+    "category": "moda"
+  },
+  {
+    "id": "biz_140",
+    "name": "Negocio 140",
+    "lat": 4.632091431590618,
+    "lng": -74.0649712444686,
+    "category": "salud"
+  },
+  {
+    "id": "biz_141",
+    "name": "Negocio 141",
+    "lat": 4.638438409581731,
+    "lng": -74.08606867816565,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_142",
+    "name": "Negocio 142",
+    "lat": 4.567364454443547,
+    "lng": -74.10029755983633,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_143",
+    "name": "Negocio 143",
+    "lat": 4.618648251194404,
+    "lng": -74.0682627663463,
+    "category": "salud"
+  },
+  {
+    "id": "biz_144",
+    "name": "Negocio 144",
+    "lat": 4.623464725520382,
+    "lng": -74.0906712583601,
+    "category": "salud"
+  },
+  {
+    "id": "biz_145",
+    "name": "Negocio 145",
+    "lat": 4.558618667503453,
+    "lng": -74.0521025855938,
+    "category": "salud"
+  },
+  {
+    "id": "biz_146",
+    "name": "Negocio 146",
+    "lat": 4.620978915675994,
+    "lng": -74.11467431339655,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_147",
+    "name": "Negocio 147",
+    "lat": 4.589703914099225,
+    "lng": -74.11842642145373,
+    "category": "salud"
+  },
+  {
+    "id": "biz_148",
+    "name": "Negocio 148",
+    "lat": 4.553421019324648,
+    "lng": -74.14035210986884,
+    "category": "moda"
+  },
+  {
+    "id": "biz_149",
+    "name": "Negocio 149",
+    "lat": 4.5658859721030405,
+    "lng": -74.14745897114943,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_150",
+    "name": "Negocio 150",
+    "lat": 4.6312271798516145,
+    "lng": -74.05257202900358,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_151",
+    "name": "Negocio 151",
+    "lat": 4.560306401219287,
+    "lng": -74.13695610459257,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_152",
+    "name": "Negocio 152",
+    "lat": 4.575014353942987,
+    "lng": -74.11014500409527,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_153",
+    "name": "Negocio 153",
+    "lat": 4.592322400505843,
+    "lng": -74.14027807448694,
+    "category": "moda"
+  },
+  {
+    "id": "biz_154",
+    "name": "Negocio 154",
+    "lat": 4.565696131167791,
+    "lng": -74.09636816402835,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_155",
+    "name": "Negocio 155",
+    "lat": 4.627159295748442,
+    "lng": -74.11107010608664,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_156",
+    "name": "Negocio 156",
+    "lat": 4.63231699241087,
+    "lng": -74.12254880767365,
+    "category": "comida"
+  },
+  {
+    "id": "biz_157",
+    "name": "Negocio 157",
+    "lat": 4.5622620146505195,
+    "lng": -74.07036099609986,
+    "category": "comida"
+  },
+  {
+    "id": "biz_158",
+    "name": "Negocio 158",
+    "lat": 4.607713774381486,
+    "lng": -74.0960220331931,
+    "category": "moda"
+  },
+  {
+    "id": "biz_159",
+    "name": "Negocio 159",
+    "lat": 4.592136147446503,
+    "lng": -74.0586003497426,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_160",
+    "name": "Negocio 160",
+    "lat": 4.589348088812112,
+    "lng": -74.10944975152404,
+    "category": "moda"
+  },
+  {
+    "id": "biz_161",
+    "name": "Negocio 161",
+    "lat": 4.57447608356914,
+    "lng": -74.0993675193748,
+    "category": "comida"
+  },
+  {
+    "id": "biz_162",
+    "name": "Negocio 162",
+    "lat": 4.610816944818935,
+    "lng": -74.10314788895823,
+    "category": "moda"
+  },
+  {
+    "id": "biz_163",
+    "name": "Negocio 163",
+    "lat": 4.601164961355821,
+    "lng": -74.13951705211188,
+    "category": "moda"
+  },
+  {
+    "id": "biz_164",
+    "name": "Negocio 164",
+    "lat": 4.561619709375631,
+    "lng": -74.05400681264555,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_165",
+    "name": "Negocio 165",
+    "lat": 4.596414982169258,
+    "lng": -74.07727318220441,
+    "category": "moda"
+  },
+  {
+    "id": "biz_166",
+    "name": "Negocio 166",
+    "lat": 4.576314462012109,
+    "lng": -74.05331804317323,
+    "category": "salud"
+  },
+  {
+    "id": "biz_167",
+    "name": "Negocio 167",
+    "lat": 4.64346073429706,
+    "lng": -74.08189126273822,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_168",
+    "name": "Negocio 168",
+    "lat": 4.567654360113439,
+    "lng": -74.05096088334506,
+    "category": "comida"
+  },
+  {
+    "id": "biz_169",
+    "name": "Negocio 169",
+    "lat": 4.618553964449552,
+    "lng": -74.14362990011705,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_170",
+    "name": "Negocio 170",
+    "lat": 4.580789174831769,
+    "lng": -74.14570752138127,
+    "category": "salud"
+  },
+  {
+    "id": "biz_171",
+    "name": "Negocio 171",
+    "lat": 4.6345935995737175,
+    "lng": -74.13940823786074,
+    "category": "salud"
+  },
+  {
+    "id": "biz_172",
+    "name": "Negocio 172",
+    "lat": 4.604911617690866,
+    "lng": -74.14510025688799,
+    "category": "moda"
+  },
+  {
+    "id": "biz_173",
+    "name": "Negocio 173",
+    "lat": 4.614721683197507,
+    "lng": -74.0619708102804,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_174",
+    "name": "Negocio 174",
+    "lat": 4.5850743508435725,
+    "lng": -74.13069482905789,
+    "category": "moda"
+  },
+  {
+    "id": "biz_175",
+    "name": "Negocio 175",
+    "lat": 4.567562173993802,
+    "lng": -74.05480553898497,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_176",
+    "name": "Negocio 176",
+    "lat": 4.609231768603024,
+    "lng": -74.09400637607054,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_177",
+    "name": "Negocio 177",
+    "lat": 4.566387640904205,
+    "lng": -74.10216592542876,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_178",
+    "name": "Negocio 178",
+    "lat": 4.617465542696993,
+    "lng": -74.10124939755585,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_179",
+    "name": "Negocio 179",
+    "lat": 4.633510384012235,
+    "lng": -74.06108592309307,
+    "category": "moda"
+  },
+  {
+    "id": "biz_180",
+    "name": "Negocio 180",
+    "lat": 4.599507215922646,
+    "lng": -74.13827910744088,
+    "category": "comida"
+  },
+  {
+    "id": "biz_181",
+    "name": "Negocio 181",
+    "lat": 4.555067446788134,
+    "lng": -74.14500310207097,
+    "category": "salud"
+  },
+  {
+    "id": "biz_182",
+    "name": "Negocio 182",
+    "lat": 4.616327073942858,
+    "lng": -74.11432488651477,
+    "category": "comida"
+  },
+  {
+    "id": "biz_183",
+    "name": "Negocio 183",
+    "lat": 4.577685475611827,
+    "lng": -74.09339871639082,
+    "category": "salud"
+  },
+  {
+    "id": "biz_184",
+    "name": "Negocio 184",
+    "lat": 4.628772599806826,
+    "lng": -74.05200938052549,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_185",
+    "name": "Negocio 185",
+    "lat": 4.595506692490199,
+    "lng": -74.14008182397781,
+    "category": "comida"
+  },
+  {
+    "id": "biz_186",
+    "name": "Negocio 186",
+    "lat": 4.640499507368944,
+    "lng": -74.07180071793992,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_187",
+    "name": "Negocio 187",
+    "lat": 4.646290664615794,
+    "lng": -74.09695416489555,
+    "category": "comida"
+  },
+  {
+    "id": "biz_188",
+    "name": "Negocio 188",
+    "lat": 4.6201993953321425,
+    "lng": -74.05590327526741,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_189",
+    "name": "Negocio 189",
+    "lat": 4.619265693022103,
+    "lng": -74.14227352643096,
+    "category": "salud"
+  },
+  {
+    "id": "biz_190",
+    "name": "Negocio 190",
+    "lat": 4.557878764691079,
+    "lng": -74.0854204046564,
+    "category": "comida"
+  },
+  {
+    "id": "biz_191",
+    "name": "Negocio 191",
+    "lat": 4.612832726171196,
+    "lng": -74.09306981354285,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_192",
+    "name": "Negocio 192",
+    "lat": 4.600129551517212,
+    "lng": -74.12073263772967,
+    "category": "comida"
+  },
+  {
+    "id": "biz_193",
+    "name": "Negocio 193",
+    "lat": 4.5645659257870745,
+    "lng": -74.09843720839042,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_194",
+    "name": "Negocio 194",
+    "lat": 4.592711731643968,
+    "lng": -74.10942629133153,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_195",
+    "name": "Negocio 195",
+    "lat": 4.555551137474307,
+    "lng": -74.11794415580668,
+    "category": "comida"
+  },
+  {
+    "id": "biz_196",
+    "name": "Negocio 196",
+    "lat": 4.588490357544356,
+    "lng": -74.09802274846922,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_197",
+    "name": "Negocio 197",
+    "lat": 4.630657996512065,
+    "lng": -74.09045821165127,
+    "category": "salud"
+  },
+  {
+    "id": "biz_198",
+    "name": "Negocio 198",
+    "lat": 4.599579361147095,
+    "lng": -74.07368545409516,
+    "category": "salud"
+  },
+  {
+    "id": "biz_199",
+    "name": "Negocio 199",
+    "lat": 4.557745207406552,
+    "lng": -74.12644307717625,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_200",
+    "name": "Negocio 200",
+    "lat": 4.60369764040908,
+    "lng": -74.07377364112612,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_201",
+    "name": "Negocio 201",
+    "lat": 4.621098593498686,
+    "lng": -74.1240538382859,
+    "category": "comida"
+  },
+  {
+    "id": "biz_202",
+    "name": "Negocio 202",
+    "lat": 4.616603838219063,
+    "lng": -74.11391409669359,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_203",
+    "name": "Negocio 203",
+    "lat": 4.627466793409449,
+    "lng": -74.12314669220821,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_204",
+    "name": "Negocio 204",
+    "lat": 4.592429202142162,
+    "lng": -74.14423460683206,
+    "category": "salud"
+  },
+  {
+    "id": "biz_205",
+    "name": "Negocio 205",
+    "lat": 4.612722387250582,
+    "lng": -74.14882995793967,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_206",
+    "name": "Negocio 206",
+    "lat": 4.550339145204323,
+    "lng": -74.07579296600146,
+    "category": "salud"
+  },
+  {
+    "id": "biz_207",
+    "name": "Negocio 207",
+    "lat": 4.615827878626806,
+    "lng": -74.10162329117475,
+    "category": "salud"
+  },
+  {
+    "id": "biz_208",
+    "name": "Negocio 208",
+    "lat": 4.565504164770067,
+    "lng": -74.1268699782034,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_209",
+    "name": "Negocio 209",
+    "lat": 4.577368199806437,
+    "lng": -74.11837746406195,
+    "category": "salud"
+  },
+  {
+    "id": "biz_210",
+    "name": "Negocio 210",
+    "lat": 4.635857584910823,
+    "lng": -74.0641294989896,
+    "category": "moda"
+  },
+  {
+    "id": "biz_211",
+    "name": "Negocio 211",
+    "lat": 4.601906188677452,
+    "lng": -74.12364010612745,
+    "category": "moda"
+  },
+  {
+    "id": "biz_212",
+    "name": "Negocio 212",
+    "lat": 4.638721089061457,
+    "lng": -74.05279910693591,
+    "category": "moda"
+  },
+  {
+    "id": "biz_213",
+    "name": "Negocio 213",
+    "lat": 4.634463095163622,
+    "lng": -74.1400276412996,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_214",
+    "name": "Negocio 214",
+    "lat": 4.590759042243964,
+    "lng": -74.0820548217652,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_215",
+    "name": "Negocio 215",
+    "lat": 4.609583572493479,
+    "lng": -74.06088253120441,
+    "category": "comida"
+  },
+  {
+    "id": "biz_216",
+    "name": "Negocio 216",
+    "lat": 4.637331190087303,
+    "lng": -74.14896867479011,
+    "category": "moda"
+  },
+  {
+    "id": "biz_217",
+    "name": "Negocio 217",
+    "lat": 4.62608158785065,
+    "lng": -74.05340064913841,
+    "category": "comida"
+  },
+  {
+    "id": "biz_218",
+    "name": "Negocio 218",
+    "lat": 4.605532043509946,
+    "lng": -74.08848724235051,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_219",
+    "name": "Negocio 219",
+    "lat": 4.585834760568001,
+    "lng": -74.13588021778786,
+    "category": "moda"
+  },
+  {
+    "id": "biz_220",
+    "name": "Negocio 220",
+    "lat": 4.642906703527993,
+    "lng": -74.06555267767355,
+    "category": "comida"
+  },
+  {
+    "id": "biz_221",
+    "name": "Negocio 221",
+    "lat": 4.574041674645764,
+    "lng": -74.09477065191801,
+    "category": "moda"
+  },
+  {
+    "id": "biz_222",
+    "name": "Negocio 222",
+    "lat": 4.593265582007607,
+    "lng": -74.050825960826,
+    "category": "salud"
+  },
+  {
+    "id": "biz_223",
+    "name": "Negocio 223",
+    "lat": 4.633108721770559,
+    "lng": -74.09876660570166,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_224",
+    "name": "Negocio 224",
+    "lat": 4.580669422772924,
+    "lng": -74.05753171698083,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_225",
+    "name": "Negocio 225",
+    "lat": 4.593289278574424,
+    "lng": -74.05871296042159,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_226",
+    "name": "Negocio 226",
+    "lat": 4.58994351289589,
+    "lng": -74.13274958792738,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_227",
+    "name": "Negocio 227",
+    "lat": 4.611103962959762,
+    "lng": -74.14978177843419,
+    "category": "comida"
+  },
+  {
+    "id": "biz_228",
+    "name": "Negocio 228",
+    "lat": 4.595539372769324,
+    "lng": -74.12331777571849,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_229",
+    "name": "Negocio 229",
+    "lat": 4.554116906576759,
+    "lng": -74.07592404045168,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_230",
+    "name": "Negocio 230",
+    "lat": 4.593059763243352,
+    "lng": -74.08566778117847,
+    "category": "comida"
+  },
+  {
+    "id": "biz_231",
+    "name": "Negocio 231",
+    "lat": 4.625748198973046,
+    "lng": -74.12112515458095,
+    "category": "salud"
+  },
+  {
+    "id": "biz_232",
+    "name": "Negocio 232",
+    "lat": 4.572731672134665,
+    "lng": -74.12165378483589,
+    "category": "moda"
+  },
+  {
+    "id": "biz_233",
+    "name": "Negocio 233",
+    "lat": 4.570553965549807,
+    "lng": -74.05264537145412,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_234",
+    "name": "Negocio 234",
+    "lat": 4.559707971062114,
+    "lng": -74.09989845927845,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_235",
+    "name": "Negocio 235",
+    "lat": 4.609451152681474,
+    "lng": -74.06599550912242,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_236",
+    "name": "Negocio 236",
+    "lat": 4.6373503348395095,
+    "lng": -74.0980601693179,
+    "category": "moda"
+  },
+  {
+    "id": "biz_237",
+    "name": "Negocio 237",
+    "lat": 4.554014211243509,
+    "lng": -74.09304289337221,
+    "category": "salud"
+  },
+  {
+    "id": "biz_238",
+    "name": "Negocio 238",
+    "lat": 4.5939087190964765,
+    "lng": -74.06205907900379,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_239",
+    "name": "Negocio 239",
+    "lat": 4.597577844491557,
+    "lng": -74.06826409182537,
+    "category": "moda"
+  },
+  {
+    "id": "biz_240",
+    "name": "Negocio 240",
+    "lat": 4.611448535051748,
+    "lng": -74.06410085330944,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_241",
+    "name": "Negocio 241",
+    "lat": 4.574072306327511,
+    "lng": -74.11233091570392,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_242",
+    "name": "Negocio 242",
+    "lat": 4.575068302938374,
+    "lng": -74.11593032343225,
+    "category": "comida"
+  },
+  {
+    "id": "biz_243",
+    "name": "Negocio 243",
+    "lat": 4.605683730452525,
+    "lng": -74.14038445270955,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_244",
+    "name": "Negocio 244",
+    "lat": 4.568619972008891,
+    "lng": -74.13039342926135,
+    "category": "comida"
+  },
+  {
+    "id": "biz_245",
+    "name": "Negocio 245",
+    "lat": 4.562897026588968,
+    "lng": -74.119032102991,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_246",
+    "name": "Negocio 246",
+    "lat": 4.5738439311331485,
+    "lng": -74.09117841479353,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_247",
+    "name": "Negocio 247",
+    "lat": 4.566063985377969,
+    "lng": -74.1341689170732,
+    "category": "moda"
+  },
+  {
+    "id": "biz_248",
+    "name": "Negocio 248",
+    "lat": 4.641163231398371,
+    "lng": -74.08841075103683,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_249",
+    "name": "Negocio 249",
+    "lat": 4.616237836597322,
+    "lng": -74.12045207453323,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_250",
+    "name": "Negocio 250",
+    "lat": 4.625227151742824,
+    "lng": -74.11566542672048,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_251",
+    "name": "Negocio 251",
+    "lat": 4.594554822236429,
+    "lng": -74.1433403712221,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_252",
+    "name": "Negocio 252",
+    "lat": 4.609498234949795,
+    "lng": -74.05906742459035,
+    "category": "comida"
+  },
+  {
+    "id": "biz_253",
+    "name": "Negocio 253",
+    "lat": 4.592283780213197,
+    "lng": -74.0965280658567,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_254",
+    "name": "Negocio 254",
+    "lat": 4.634862424950534,
+    "lng": -74.05744100441008,
+    "category": "comida"
+  },
+  {
+    "id": "biz_255",
+    "name": "Negocio 255",
+    "lat": 4.589520461888515,
+    "lng": -74.06497871177284,
+    "category": "moda"
+  },
+  {
+    "id": "biz_256",
+    "name": "Negocio 256",
+    "lat": 4.5994012388840835,
+    "lng": -74.1050284990825,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_257",
+    "name": "Negocio 257",
+    "lat": 4.6271821775827915,
+    "lng": -74.07355267498878,
+    "category": "comida"
+  },
+  {
+    "id": "biz_258",
+    "name": "Negocio 258",
+    "lat": 4.636904669721915,
+    "lng": -74.07825055831465,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_259",
+    "name": "Negocio 259",
+    "lat": 4.5703473453872245,
+    "lng": -74.07970476082275,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_260",
+    "name": "Negocio 260",
+    "lat": 4.565927228913564,
+    "lng": -74.11675697366857,
+    "category": "salud"
+  },
+  {
+    "id": "biz_261",
+    "name": "Negocio 261",
+    "lat": 4.5714683870157,
+    "lng": -74.07616492227092,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_262",
+    "name": "Negocio 262",
+    "lat": 4.598642547827514,
+    "lng": -74.09017870963115,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_263",
+    "name": "Negocio 263",
+    "lat": 4.576541422536248,
+    "lng": -74.13375393951527,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_264",
+    "name": "Negocio 264",
+    "lat": 4.555478268535257,
+    "lng": -74.09440345916803,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_265",
+    "name": "Negocio 265",
+    "lat": 4.578177269000211,
+    "lng": -74.10467729128742,
+    "category": "salud"
+  },
+  {
+    "id": "biz_266",
+    "name": "Negocio 266",
+    "lat": 4.5787218043776035,
+    "lng": -74.08672103576477,
+    "category": "salud"
+  },
+  {
+    "id": "biz_267",
+    "name": "Negocio 267",
+    "lat": 4.6487513414637975,
+    "lng": -74.09152543720214,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_268",
+    "name": "Negocio 268",
+    "lat": 4.59808928232916,
+    "lng": -74.07311117411265,
+    "category": "comida"
+  },
+  {
+    "id": "biz_269",
+    "name": "Negocio 269",
+    "lat": 4.595401605458891,
+    "lng": -74.0890818010058,
+    "category": "salud"
+  },
+  {
+    "id": "biz_270",
+    "name": "Negocio 270",
+    "lat": 4.589567653670503,
+    "lng": -74.11988858531141,
+    "category": "comida"
+  },
+  {
+    "id": "biz_271",
+    "name": "Negocio 271",
+    "lat": 4.608168432292242,
+    "lng": -74.11328377932405,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_272",
+    "name": "Negocio 272",
+    "lat": 4.6448256950625,
+    "lng": -74.05513400469414,
+    "category": "comida"
+  },
+  {
+    "id": "biz_273",
+    "name": "Negocio 273",
+    "lat": 4.586060613650241,
+    "lng": -74.13589012235063,
+    "category": "salud"
+  },
+  {
+    "id": "biz_274",
+    "name": "Negocio 274",
+    "lat": 4.630009823512553,
+    "lng": -74.05132643374453,
+    "category": "comida"
+  },
+  {
+    "id": "biz_275",
+    "name": "Negocio 275",
+    "lat": 4.616795128402126,
+    "lng": -74.12724248493315,
+    "category": "salud"
+  },
+  {
+    "id": "biz_276",
+    "name": "Negocio 276",
+    "lat": 4.600037946004818,
+    "lng": -74.11623960397836,
+    "category": "salud"
+  },
+  {
+    "id": "biz_277",
+    "name": "Negocio 277",
+    "lat": 4.611093438128068,
+    "lng": -74.08352882910785,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_278",
+    "name": "Negocio 278",
+    "lat": 4.588823908830372,
+    "lng": -74.12455285634718,
+    "category": "moda"
+  },
+  {
+    "id": "biz_279",
+    "name": "Negocio 279",
+    "lat": 4.551106425316634,
+    "lng": -74.11165898378194,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_280",
+    "name": "Negocio 280",
+    "lat": 4.595748703597308,
+    "lng": -74.1215918390804,
+    "category": "moda"
+  },
+  {
+    "id": "biz_281",
+    "name": "Negocio 281",
+    "lat": 4.58164929011042,
+    "lng": -74.09351203171714,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_282",
+    "name": "Negocio 282",
+    "lat": 4.623773138651827,
+    "lng": -74.14794374718578,
+    "category": "comida"
+  },
+  {
+    "id": "biz_283",
+    "name": "Negocio 283",
+    "lat": 4.598922592066762,
+    "lng": -74.14795723591402,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_284",
+    "name": "Negocio 284",
+    "lat": 4.607258198639883,
+    "lng": -74.05724655107362,
+    "category": "salud"
+  },
+  {
+    "id": "biz_285",
+    "name": "Negocio 285",
+    "lat": 4.5839471104355995,
+    "lng": -74.14592173236584,
+    "category": "moda"
+  },
+  {
+    "id": "biz_286",
+    "name": "Negocio 286",
+    "lat": 4.630146266585793,
+    "lng": -74.0586401371764,
+    "category": "moda"
+  },
+  {
+    "id": "biz_287",
+    "name": "Negocio 287",
+    "lat": 4.611689586100787,
+    "lng": -74.07291760878914,
+    "category": "moda"
+  },
+  {
+    "id": "biz_288",
+    "name": "Negocio 288",
+    "lat": 4.63732713180361,
+    "lng": -74.14947613441689,
+    "category": "comida"
+  },
+  {
+    "id": "biz_289",
+    "name": "Negocio 289",
+    "lat": 4.649651622200332,
+    "lng": -74.14651163844373,
+    "category": "comida"
+  },
+  {
+    "id": "biz_290",
+    "name": "Negocio 290",
+    "lat": 4.593358462947396,
+    "lng": -74.09961334514614,
+    "category": "comida"
+  },
+  {
+    "id": "biz_291",
+    "name": "Negocio 291",
+    "lat": 4.587269959922468,
+    "lng": -74.14348350434432,
+    "category": "moda"
+  },
+  {
+    "id": "biz_292",
+    "name": "Negocio 292",
+    "lat": 4.557491742902115,
+    "lng": -74.13450681237686,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_293",
+    "name": "Negocio 293",
+    "lat": 4.5848579319595295,
+    "lng": -74.06034868327171,
+    "category": "moda"
+  },
+  {
+    "id": "biz_294",
+    "name": "Negocio 294",
+    "lat": 4.6347982623646224,
+    "lng": -74.06944859057432,
+    "category": "salud"
+  },
+  {
+    "id": "biz_295",
+    "name": "Negocio 295",
+    "lat": 4.649439175004323,
+    "lng": -74.1357729615321,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_296",
+    "name": "Negocio 296",
+    "lat": 4.551113001096451,
+    "lng": -74.09904633860144,
+    "category": "moda"
+  },
+  {
+    "id": "biz_297",
+    "name": "Negocio 297",
+    "lat": 4.557093983057964,
+    "lng": -74.14288139350812,
+    "category": "moda"
+  },
+  {
+    "id": "biz_298",
+    "name": "Negocio 298",
+    "lat": 4.585902032187103,
+    "lng": -74.12980983708653,
+    "category": "moda"
+  },
+  {
+    "id": "biz_299",
+    "name": "Negocio 299",
+    "lat": 4.64785973050692,
+    "lng": -74.1071017451172,
+    "category": "moda"
+  },
+  {
+    "id": "biz_300",
+    "name": "Negocio 300",
+    "lat": 4.648198816977808,
+    "lng": -74.12774695063587,
+    "category": "moda"
+  },
+  {
+    "id": "biz_301",
+    "name": "Negocio 301",
+    "lat": 4.630877508072116,
+    "lng": -74.06352406771232,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_302",
+    "name": "Negocio 302",
+    "lat": 4.58075927576741,
+    "lng": -74.06941324460986,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_303",
+    "name": "Negocio 303",
+    "lat": 4.621916153832839,
+    "lng": -74.05413626428043,
+    "category": "salud"
+  },
+  {
+    "id": "biz_304",
+    "name": "Negocio 304",
+    "lat": 4.631054735030599,
+    "lng": -74.11742376858705,
+    "category": "comida"
+  },
+  {
+    "id": "biz_305",
+    "name": "Negocio 305",
+    "lat": 4.616309593207195,
+    "lng": -74.11785558657694,
+    "category": "salud"
+  },
+  {
+    "id": "biz_306",
+    "name": "Negocio 306",
+    "lat": 4.572070784943858,
+    "lng": -74.05909815899341,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_307",
+    "name": "Negocio 307",
+    "lat": 4.5668764422281285,
+    "lng": -74.10213817325327,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_308",
+    "name": "Negocio 308",
+    "lat": 4.550686788365781,
+    "lng": -74.11370638768601,
+    "category": "moda"
+  },
+  {
+    "id": "biz_309",
+    "name": "Negocio 309",
+    "lat": 4.55935443305067,
+    "lng": -74.06253014527516,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_310",
+    "name": "Negocio 310",
+    "lat": 4.631598965080662,
+    "lng": -74.10530614864294,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_311",
+    "name": "Negocio 311",
+    "lat": 4.6175490320963,
+    "lng": -74.14341473727997,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_312",
+    "name": "Negocio 312",
+    "lat": 4.649320551526435,
+    "lng": -74.0695723009243,
+    "category": "moda"
+  },
+  {
+    "id": "biz_313",
+    "name": "Negocio 313",
+    "lat": 4.569472610992132,
+    "lng": -74.14317552016726,
+    "category": "comida"
+  },
+  {
+    "id": "biz_314",
+    "name": "Negocio 314",
+    "lat": 4.558524931538621,
+    "lng": -74.07330221217501,
+    "category": "comida"
+  },
+  {
+    "id": "biz_315",
+    "name": "Negocio 315",
+    "lat": 4.592671438444599,
+    "lng": -74.12446192243104,
+    "category": "salud"
+  },
+  {
+    "id": "biz_316",
+    "name": "Negocio 316",
+    "lat": 4.559477829482128,
+    "lng": -74.108515967568,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_317",
+    "name": "Negocio 317",
+    "lat": 4.634462497117454,
+    "lng": -74.10434743367836,
+    "category": "salud"
+  },
+  {
+    "id": "biz_318",
+    "name": "Negocio 318",
+    "lat": 4.612130347422981,
+    "lng": -74.08701634860026,
+    "category": "moda"
+  },
+  {
+    "id": "biz_319",
+    "name": "Negocio 319",
+    "lat": 4.605879341972045,
+    "lng": -74.11607906796868,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_320",
+    "name": "Negocio 320",
+    "lat": 4.630982731767648,
+    "lng": -74.14887425013036,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_321",
+    "name": "Negocio 321",
+    "lat": 4.6421102916562536,
+    "lng": -74.0983489698789,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_322",
+    "name": "Negocio 322",
+    "lat": 4.558235513705412,
+    "lng": -74.06983068291328,
+    "category": "moda"
+  },
+  {
+    "id": "biz_323",
+    "name": "Negocio 323",
+    "lat": 4.6012672745384995,
+    "lng": -74.08760010134559,
+    "category": "salud"
+  },
+  {
+    "id": "biz_324",
+    "name": "Negocio 324",
+    "lat": 4.579086869399128,
+    "lng": -74.11889391373549,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_325",
+    "name": "Negocio 325",
+    "lat": 4.569592774546085,
+    "lng": -74.05214137170911,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_326",
+    "name": "Negocio 326",
+    "lat": 4.636554698433825,
+    "lng": -74.1070566320743,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_327",
+    "name": "Negocio 327",
+    "lat": 4.570112944665067,
+    "lng": -74.13118075988852,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_328",
+    "name": "Negocio 328",
+    "lat": 4.6488668391168915,
+    "lng": -74.10404308033772,
+    "category": "comida"
+  },
+  {
+    "id": "biz_329",
+    "name": "Negocio 329",
+    "lat": 4.627817172965725,
+    "lng": -74.07480801133833,
+    "category": "moda"
+  },
+  {
+    "id": "biz_330",
+    "name": "Negocio 330",
+    "lat": 4.553810395029672,
+    "lng": -74.14039628790779,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_331",
+    "name": "Negocio 331",
+    "lat": 4.617545893550666,
+    "lng": -74.06976414997634,
+    "category": "moda"
+  },
+  {
+    "id": "biz_332",
+    "name": "Negocio 332",
+    "lat": 4.643799016952701,
+    "lng": -74.14601981563673,
+    "category": "moda"
+  },
+  {
+    "id": "biz_333",
+    "name": "Negocio 333",
+    "lat": 4.619505291113213,
+    "lng": -74.07666564170887,
+    "category": "moda"
+  },
+  {
+    "id": "biz_334",
+    "name": "Negocio 334",
+    "lat": 4.633390409216133,
+    "lng": -74.07978453032727,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_335",
+    "name": "Negocio 335",
+    "lat": 4.645010075321389,
+    "lng": -74.05842957949181,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_336",
+    "name": "Negocio 336",
+    "lat": 4.570039147913655,
+    "lng": -74.1350536422549,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_337",
+    "name": "Negocio 337",
+    "lat": 4.558958793023386,
+    "lng": -74.14278739453115,
+    "category": "moda"
+  },
+  {
+    "id": "biz_338",
+    "name": "Negocio 338",
+    "lat": 4.5944598265680385,
+    "lng": -74.1283806359241,
+    "category": "salud"
+  },
+  {
+    "id": "biz_339",
+    "name": "Negocio 339",
+    "lat": 4.588582515622807,
+    "lng": -74.14499057799293,
+    "category": "salud"
+  },
+  {
+    "id": "biz_340",
+    "name": "Negocio 340",
+    "lat": 4.554894217634841,
+    "lng": -74.13390892005911,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_341",
+    "name": "Negocio 341",
+    "lat": 4.558747356382946,
+    "lng": -74.07239084837924,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_342",
+    "name": "Negocio 342",
+    "lat": 4.649050728844381,
+    "lng": -74.09416429624213,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_343",
+    "name": "Negocio 343",
+    "lat": 4.588711576858961,
+    "lng": -74.09205983335586,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_344",
+    "name": "Negocio 344",
+    "lat": 4.603995386879117,
+    "lng": -74.08272765355586,
+    "category": "comida"
+  },
+  {
+    "id": "biz_345",
+    "name": "Negocio 345",
+    "lat": 4.6350087336966075,
+    "lng": -74.13588292712414,
+    "category": "comida"
+  },
+  {
+    "id": "biz_346",
+    "name": "Negocio 346",
+    "lat": 4.562150645697512,
+    "lng": -74.12810995479502,
+    "category": "moda"
+  },
+  {
+    "id": "biz_347",
+    "name": "Negocio 347",
+    "lat": 4.567642390014676,
+    "lng": -74.0684424627372,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_348",
+    "name": "Negocio 348",
+    "lat": 4.5571080283388286,
+    "lng": -74.12170291864373,
+    "category": "moda"
+  },
+  {
+    "id": "biz_349",
+    "name": "Negocio 349",
+    "lat": 4.6032482523653195,
+    "lng": -74.14016717107866,
+    "category": "comida"
+  },
+  {
+    "id": "biz_350",
+    "name": "Negocio 350",
+    "lat": 4.622649401519535,
+    "lng": -74.13234601364863,
+    "category": "salud"
+  },
+  {
+    "id": "biz_351",
+    "name": "Negocio 351",
+    "lat": 4.590287775342377,
+    "lng": -74.1139088871518,
+    "category": "comida"
+  },
+  {
+    "id": "biz_352",
+    "name": "Negocio 352",
+    "lat": 4.621610460163405,
+    "lng": -74.07943675357295,
+    "category": "salud"
+  },
+  {
+    "id": "biz_353",
+    "name": "Negocio 353",
+    "lat": 4.577998963467462,
+    "lng": -74.07592481062328,
+    "category": "comida"
+  },
+  {
+    "id": "biz_354",
+    "name": "Negocio 354",
+    "lat": 4.562307461477968,
+    "lng": -74.06459467607861,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_355",
+    "name": "Negocio 355",
+    "lat": 4.552234097852525,
+    "lng": -74.12112737720115,
+    "category": "comida"
+  },
+  {
+    "id": "biz_356",
+    "name": "Negocio 356",
+    "lat": 4.639131518559826,
+    "lng": -74.09298005800947,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_357",
+    "name": "Negocio 357",
+    "lat": 4.616514199216526,
+    "lng": -74.14641944211473,
+    "category": "moda"
+  },
+  {
+    "id": "biz_358",
+    "name": "Negocio 358",
+    "lat": 4.554802774496944,
+    "lng": -74.13575305036892,
+    "category": "comida"
+  },
+  {
+    "id": "biz_359",
+    "name": "Negocio 359",
+    "lat": 4.595676594573276,
+    "lng": -74.09299638555503,
+    "category": "salud"
+  },
+  {
+    "id": "biz_360",
+    "name": "Negocio 360",
+    "lat": 4.55380409156108,
+    "lng": -74.11005373431468,
+    "category": "salud"
+  },
+  {
+    "id": "biz_361",
+    "name": "Negocio 361",
+    "lat": 4.644204191724545,
+    "lng": -74.07040721250206,
+    "category": "moda"
+  },
+  {
+    "id": "biz_362",
+    "name": "Negocio 362",
+    "lat": 4.5899663501607995,
+    "lng": -74.0664791414299,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_363",
+    "name": "Negocio 363",
+    "lat": 4.624445442437958,
+    "lng": -74.13821894391702,
+    "category": "comida"
+  },
+  {
+    "id": "biz_364",
+    "name": "Negocio 364",
+    "lat": 4.5737219110727265,
+    "lng": -74.121572191426,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_365",
+    "name": "Negocio 365",
+    "lat": 4.640313600289022,
+    "lng": -74.11926666645827,
+    "category": "moda"
+  },
+  {
+    "id": "biz_366",
+    "name": "Negocio 366",
+    "lat": 4.583201693074661,
+    "lng": -74.07772953407593,
+    "category": "comida"
+  },
+  {
+    "id": "biz_367",
+    "name": "Negocio 367",
+    "lat": 4.596709512911104,
+    "lng": -74.10823769288953,
+    "category": "salud"
+  },
+  {
+    "id": "biz_368",
+    "name": "Negocio 368",
+    "lat": 4.644464659923707,
+    "lng": -74.06357674957992,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_369",
+    "name": "Negocio 369",
+    "lat": 4.584919187132045,
+    "lng": -74.07838171926467,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_370",
+    "name": "Negocio 370",
+    "lat": 4.575119478706006,
+    "lng": -74.11090707430104,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_371",
+    "name": "Negocio 371",
+    "lat": 4.56405634673979,
+    "lng": -74.12775500345161,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_372",
+    "name": "Negocio 372",
+    "lat": 4.63579551719813,
+    "lng": -74.14424819160348,
+    "category": "comida"
+  },
+  {
+    "id": "biz_373",
+    "name": "Negocio 373",
+    "lat": 4.647422253680901,
+    "lng": -74.11798736266695,
+    "category": "moda"
+  },
+  {
+    "id": "biz_374",
+    "name": "Negocio 374",
+    "lat": 4.604830339130153,
+    "lng": -74.13624961058552,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_375",
+    "name": "Negocio 375",
+    "lat": 4.638780966567499,
+    "lng": -74.08866580735736,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_376",
+    "name": "Negocio 376",
+    "lat": 4.627775120755286,
+    "lng": -74.11605454927572,
+    "category": "moda"
+  },
+  {
+    "id": "biz_377",
+    "name": "Negocio 377",
+    "lat": 4.594537734607769,
+    "lng": -74.07856914885947,
+    "category": "comida"
+  },
+  {
+    "id": "biz_378",
+    "name": "Negocio 378",
+    "lat": 4.638907507811125,
+    "lng": -74.08381512986293,
+    "category": "salud"
+  },
+  {
+    "id": "biz_379",
+    "name": "Negocio 379",
+    "lat": 4.62599376177275,
+    "lng": -74.1001733890994,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_380",
+    "name": "Negocio 380",
+    "lat": 4.623639354018875,
+    "lng": -74.09822394526388,
+    "category": "comida"
+  },
+  {
+    "id": "biz_381",
+    "name": "Negocio 381",
+    "lat": 4.603219437855562,
+    "lng": -74.08454935371279,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_382",
+    "name": "Negocio 382",
+    "lat": 4.5864039114254105,
+    "lng": -74.08755514224725,
+    "category": "comida"
+  },
+  {
+    "id": "biz_383",
+    "name": "Negocio 383",
+    "lat": 4.5547693910601605,
+    "lng": -74.062653007853,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_384",
+    "name": "Negocio 384",
+    "lat": 4.580347264305874,
+    "lng": -74.08060458429817,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_385",
+    "name": "Negocio 385",
+    "lat": 4.553757970611257,
+    "lng": -74.14184247269466,
+    "category": "comida"
+  },
+  {
+    "id": "biz_386",
+    "name": "Negocio 386",
+    "lat": 4.58877805956689,
+    "lng": -74.14187070838663,
+    "category": "comida"
+  },
+  {
+    "id": "biz_387",
+    "name": "Negocio 387",
+    "lat": 4.589823595765124,
+    "lng": -74.08127901646196,
+    "category": "moda"
+  },
+  {
+    "id": "biz_388",
+    "name": "Negocio 388",
+    "lat": 4.556578200315628,
+    "lng": -74.11059403740474,
+    "category": "salud"
+  },
+  {
+    "id": "biz_389",
+    "name": "Negocio 389",
+    "lat": 4.576494382862864,
+    "lng": -74.1452104984205,
+    "category": "moda"
+  },
+  {
+    "id": "biz_390",
+    "name": "Negocio 390",
+    "lat": 4.604180805461128,
+    "lng": -74.08242955500727,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_391",
+    "name": "Negocio 391",
+    "lat": 4.56783047704903,
+    "lng": -74.10149358500882,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_392",
+    "name": "Negocio 392",
+    "lat": 4.619621912165571,
+    "lng": -74.12818201776356,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_393",
+    "name": "Negocio 393",
+    "lat": 4.608779608232267,
+    "lng": -74.0672318570728,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_394",
+    "name": "Negocio 394",
+    "lat": 4.564867753746193,
+    "lng": -74.11658730418756,
+    "category": "salud"
+  },
+  {
+    "id": "biz_395",
+    "name": "Negocio 395",
+    "lat": 4.648049211850665,
+    "lng": -74.14271115956986,
+    "category": "moda"
+  },
+  {
+    "id": "biz_396",
+    "name": "Negocio 396",
+    "lat": 4.61861669154145,
+    "lng": -74.05025304950175,
+    "category": "comida"
+  },
+  {
+    "id": "biz_397",
+    "name": "Negocio 397",
+    "lat": 4.5502422687218695,
+    "lng": -74.14522350978518,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_398",
+    "name": "Negocio 398",
+    "lat": 4.577370990637581,
+    "lng": -74.121435876512,
+    "category": "comida"
+  },
+  {
+    "id": "biz_399",
+    "name": "Negocio 399",
+    "lat": 4.594903004693198,
+    "lng": -74.06283802255003,
+    "category": "salud"
+  },
+  {
+    "id": "biz_400",
+    "name": "Negocio 400",
+    "lat": 4.647683903347675,
+    "lng": -74.08610270285584,
+    "category": "moda"
+  },
+  {
+    "id": "biz_401",
+    "name": "Negocio 401",
+    "lat": 4.591743291298426,
+    "lng": -74.09075391111017,
+    "category": "salud"
+  },
+  {
+    "id": "biz_402",
+    "name": "Negocio 402",
+    "lat": 4.645389482718042,
+    "lng": -74.0862080460565,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_403",
+    "name": "Negocio 403",
+    "lat": 4.57633703360546,
+    "lng": -74.11303579211713,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_404",
+    "name": "Negocio 404",
+    "lat": 4.593112583802087,
+    "lng": -74.07724857013673,
+    "category": "moda"
+  },
+  {
+    "id": "biz_405",
+    "name": "Negocio 405",
+    "lat": 4.627679021910759,
+    "lng": -74.07610966403095,
+    "category": "comida"
+  },
+  {
+    "id": "biz_406",
+    "name": "Negocio 406",
+    "lat": 4.5519978489770665,
+    "lng": -74.09112374825126,
+    "category": "comida"
+  },
+  {
+    "id": "biz_407",
+    "name": "Negocio 407",
+    "lat": 4.6104398270385145,
+    "lng": -74.12999535133002,
+    "category": "moda"
+  },
+  {
+    "id": "biz_408",
+    "name": "Negocio 408",
+    "lat": 4.639471639762122,
+    "lng": -74.06554132949137,
+    "category": "salud"
+  },
+  {
+    "id": "biz_409",
+    "name": "Negocio 409",
+    "lat": 4.637282368314042,
+    "lng": -74.0825980447415,
+    "category": "comida"
+  },
+  {
+    "id": "biz_410",
+    "name": "Negocio 410",
+    "lat": 4.608380796102676,
+    "lng": -74.1282804759703,
+    "category": "salud"
+  },
+  {
+    "id": "biz_411",
+    "name": "Negocio 411",
+    "lat": 4.586404178727872,
+    "lng": -74.13759430716622,
+    "category": "moda"
+  },
+  {
+    "id": "biz_412",
+    "name": "Negocio 412",
+    "lat": 4.589399034910929,
+    "lng": -74.06865706034868,
+    "category": "moda"
+  },
+  {
+    "id": "biz_413",
+    "name": "Negocio 413",
+    "lat": 4.605545049989199,
+    "lng": -74.0785304319579,
+    "category": "salud"
+  },
+  {
+    "id": "biz_414",
+    "name": "Negocio 414",
+    "lat": 4.561361790815805,
+    "lng": -74.14081027849694,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_415",
+    "name": "Negocio 415",
+    "lat": 4.606880294170267,
+    "lng": -74.07838273900917,
+    "category": "comida"
+  },
+  {
+    "id": "biz_416",
+    "name": "Negocio 416",
+    "lat": 4.584245465853773,
+    "lng": -74.08116643559087,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_417",
+    "name": "Negocio 417",
+    "lat": 4.578370533119508,
+    "lng": -74.0894804251702,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_418",
+    "name": "Negocio 418",
+    "lat": 4.612888149780961,
+    "lng": -74.10764660036332,
+    "category": "salud"
+  },
+  {
+    "id": "biz_419",
+    "name": "Negocio 419",
+    "lat": 4.64616842447237,
+    "lng": -74.11996303765979,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_420",
+    "name": "Negocio 420",
+    "lat": 4.640915308079027,
+    "lng": -74.14416534246187,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_421",
+    "name": "Negocio 421",
+    "lat": 4.588248466413414,
+    "lng": -74.05537717244492,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_422",
+    "name": "Negocio 422",
+    "lat": 4.5730024279681825,
+    "lng": -74.09131765480777,
+    "category": "moda"
+  },
+  {
+    "id": "biz_423",
+    "name": "Negocio 423",
+    "lat": 4.5829167500742525,
+    "lng": -74.08828474085094,
+    "category": "comida"
+  },
+  {
+    "id": "biz_424",
+    "name": "Negocio 424",
+    "lat": 4.5502131643351404,
+    "lng": -74.07087987874178,
+    "category": "moda"
+  },
+  {
+    "id": "biz_425",
+    "name": "Negocio 425",
+    "lat": 4.594135564018649,
+    "lng": -74.09221541671413,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_426",
+    "name": "Negocio 426",
+    "lat": 4.64642361299635,
+    "lng": -74.12035408979837,
+    "category": "comida"
+  },
+  {
+    "id": "biz_427",
+    "name": "Negocio 427",
+    "lat": 4.60167751040934,
+    "lng": -74.06189856008474,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_428",
+    "name": "Negocio 428",
+    "lat": 4.6071053011492396,
+    "lng": -74.103333895701,
+    "category": "salud"
+  },
+  {
+    "id": "biz_429",
+    "name": "Negocio 429",
+    "lat": 4.566071760420857,
+    "lng": -74.14116652481863,
+    "category": "salud"
+  },
+  {
+    "id": "biz_430",
+    "name": "Negocio 430",
+    "lat": 4.637711777797447,
+    "lng": -74.12169154382052,
+    "category": "moda"
+  },
+  {
+    "id": "biz_431",
+    "name": "Negocio 431",
+    "lat": 4.6096906676593035,
+    "lng": -74.08764004965742,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_432",
+    "name": "Negocio 432",
+    "lat": 4.621913914597213,
+    "lng": -74.05912663845334,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_433",
+    "name": "Negocio 433",
+    "lat": 4.641257599662405,
+    "lng": -74.14129681956624,
+    "category": "moda"
+  },
+  {
+    "id": "biz_434",
+    "name": "Negocio 434",
+    "lat": 4.565054951102361,
+    "lng": -74.10856221125282,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_435",
+    "name": "Negocio 435",
+    "lat": 4.6471153932378115,
+    "lng": -74.06446702379705,
+    "category": "comida"
+  },
+  {
+    "id": "biz_436",
+    "name": "Negocio 436",
+    "lat": 4.556527742951532,
+    "lng": -74.12441573888066,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_437",
+    "name": "Negocio 437",
+    "lat": 4.633512448697185,
+    "lng": -74.10435669690061,
+    "category": "comida"
+  },
+  {
+    "id": "biz_438",
+    "name": "Negocio 438",
+    "lat": 4.623689435485826,
+    "lng": -74.05913122309794,
+    "category": "salud"
+  },
+  {
+    "id": "biz_439",
+    "name": "Negocio 439",
+    "lat": 4.635730940625065,
+    "lng": -74.10204263807215,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_440",
+    "name": "Negocio 440",
+    "lat": 4.640152176090292,
+    "lng": -74.14789627974436,
+    "category": "moda"
+  },
+  {
+    "id": "biz_441",
+    "name": "Negocio 441",
+    "lat": 4.562058936233536,
+    "lng": -74.12141350880553,
+    "category": "comida"
+  },
+  {
+    "id": "biz_442",
+    "name": "Negocio 442",
+    "lat": 4.649247093161765,
+    "lng": -74.12416893747628,
+    "category": "moda"
+  },
+  {
+    "id": "biz_443",
+    "name": "Negocio 443",
+    "lat": 4.633250229604266,
+    "lng": -74.10040511677597,
+    "category": "comida"
+  },
+  {
+    "id": "biz_444",
+    "name": "Negocio 444",
+    "lat": 4.562084964131551,
+    "lng": -74.12891577409607,
+    "category": "comida"
+  },
+  {
+    "id": "biz_445",
+    "name": "Negocio 445",
+    "lat": 4.56125448958058,
+    "lng": -74.11137886846849,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_446",
+    "name": "Negocio 446",
+    "lat": 4.558409927819079,
+    "lng": -74.06318294572851,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_447",
+    "name": "Negocio 447",
+    "lat": 4.641331100571432,
+    "lng": -74.10072964866721,
+    "category": "moda"
+  },
+  {
+    "id": "biz_448",
+    "name": "Negocio 448",
+    "lat": 4.58003518581163,
+    "lng": -74.12921384922721,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_449",
+    "name": "Negocio 449",
+    "lat": 4.58242691890631,
+    "lng": -74.12809290139579,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_450",
+    "name": "Negocio 450",
+    "lat": 4.64842656481273,
+    "lng": -74.14717704581355,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_451",
+    "name": "Negocio 451",
+    "lat": 4.5837300352252015,
+    "lng": -74.06449886918033,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_452",
+    "name": "Negocio 452",
+    "lat": 4.6401395615078105,
+    "lng": -74.05378375819708,
+    "category": "comida"
+  },
+  {
+    "id": "biz_453",
+    "name": "Negocio 453",
+    "lat": 4.553280566723298,
+    "lng": -74.14243835187618,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_454",
+    "name": "Negocio 454",
+    "lat": 4.589129603390296,
+    "lng": -74.05513184164553,
+    "category": "moda"
+  },
+  {
+    "id": "biz_455",
+    "name": "Negocio 455",
+    "lat": 4.591149953124202,
+    "lng": -74.05598317082291,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_456",
+    "name": "Negocio 456",
+    "lat": 4.6100231687267925,
+    "lng": -74.11689637967001,
+    "category": "salud"
+  },
+  {
+    "id": "biz_457",
+    "name": "Negocio 457",
+    "lat": 4.645258954004372,
+    "lng": -74.11171392152275,
+    "category": "comida"
+  },
+  {
+    "id": "biz_458",
+    "name": "Negocio 458",
+    "lat": 4.615600893718303,
+    "lng": -74.09494068326998,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_459",
+    "name": "Negocio 459",
+    "lat": 4.557598852410753,
+    "lng": -74.08652948297184,
+    "category": "comida"
+  },
+  {
+    "id": "biz_460",
+    "name": "Negocio 460",
+    "lat": 4.5592243150912175,
+    "lng": -74.11457914882767,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_461",
+    "name": "Negocio 461",
+    "lat": 4.647425851261378,
+    "lng": -74.12716309278765,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_462",
+    "name": "Negocio 462",
+    "lat": 4.6292089556568055,
+    "lng": -74.1207240732854,
+    "category": "salud"
+  },
+  {
+    "id": "biz_463",
+    "name": "Negocio 463",
+    "lat": 4.558485554382903,
+    "lng": -74.07548594396152,
+    "category": "comida"
+  },
+  {
+    "id": "biz_464",
+    "name": "Negocio 464",
+    "lat": 4.551665278776508,
+    "lng": -74.11232939456724,
+    "category": "moda"
+  },
+  {
+    "id": "biz_465",
+    "name": "Negocio 465",
+    "lat": 4.617513574850331,
+    "lng": -74.07943877052239,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_466",
+    "name": "Negocio 466",
+    "lat": 4.593544522049723,
+    "lng": -74.08768844112164,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_467",
+    "name": "Negocio 467",
+    "lat": 4.5838496288870125,
+    "lng": -74.1490483499753,
+    "category": "salud"
+  },
+  {
+    "id": "biz_468",
+    "name": "Negocio 468",
+    "lat": 4.598006781596706,
+    "lng": -74.08290363470664,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_469",
+    "name": "Negocio 469",
+    "lat": 4.611753586477251,
+    "lng": -74.10533434663752,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_470",
+    "name": "Negocio 470",
+    "lat": 4.564794526661041,
+    "lng": -74.05130883609928,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_471",
+    "name": "Negocio 471",
+    "lat": 4.567366734296413,
+    "lng": -74.05658949237788,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_472",
+    "name": "Negocio 472",
+    "lat": 4.6120417266656935,
+    "lng": -74.14926669812628,
+    "category": "moda"
+  },
+  {
+    "id": "biz_473",
+    "name": "Negocio 473",
+    "lat": 4.577340801664362,
+    "lng": -74.11579654241972,
+    "category": "moda"
+  },
+  {
+    "id": "biz_474",
+    "name": "Negocio 474",
+    "lat": 4.607400920191084,
+    "lng": -74.10006672112576,
+    "category": "salud"
+  },
+  {
+    "id": "biz_475",
+    "name": "Negocio 475",
+    "lat": 4.61065006424656,
+    "lng": -74.06033863134543,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_476",
+    "name": "Negocio 476",
+    "lat": 4.635268943835177,
+    "lng": -74.09061558190142,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_477",
+    "name": "Negocio 477",
+    "lat": 4.630462600533069,
+    "lng": -74.13052572547882,
+    "category": "salud"
+  },
+  {
+    "id": "biz_478",
+    "name": "Negocio 478",
+    "lat": 4.598361450579155,
+    "lng": -74.08599030891916,
+    "category": "salud"
+  },
+  {
+    "id": "biz_479",
+    "name": "Negocio 479",
+    "lat": 4.57188667212002,
+    "lng": -74.05348151381675,
+    "category": "moda"
+  },
+  {
+    "id": "biz_480",
+    "name": "Negocio 480",
+    "lat": 4.561756695376815,
+    "lng": -74.08060358388126,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_481",
+    "name": "Negocio 481",
+    "lat": 4.556149890131174,
+    "lng": -74.14636998679437,
+    "category": "comida"
+  },
+  {
+    "id": "biz_482",
+    "name": "Negocio 482",
+    "lat": 4.587255410066301,
+    "lng": -74.0661470584207,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_483",
+    "name": "Negocio 483",
+    "lat": 4.598292981478077,
+    "lng": -74.09936018291239,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_484",
+    "name": "Negocio 484",
+    "lat": 4.555775830487687,
+    "lng": -74.08894610578768,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_485",
+    "name": "Negocio 485",
+    "lat": 4.617099297628288,
+    "lng": -74.08844439919834,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_486",
+    "name": "Negocio 486",
+    "lat": 4.59934213888931,
+    "lng": -74.08342504893602,
+    "category": "comida"
+  },
+  {
+    "id": "biz_487",
+    "name": "Negocio 487",
+    "lat": 4.629397373851334,
+    "lng": -74.09249268410505,
+    "category": "salud"
+  },
+  {
+    "id": "biz_488",
+    "name": "Negocio 488",
+    "lat": 4.623746832529316,
+    "lng": -74.12081697690326,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_489",
+    "name": "Negocio 489",
+    "lat": 4.557608388192578,
+    "lng": -74.07237472160449,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_490",
+    "name": "Negocio 490",
+    "lat": 4.552746876701953,
+    "lng": -74.08203721254728,
+    "category": "comida"
+  },
+  {
+    "id": "biz_491",
+    "name": "Negocio 491",
+    "lat": 4.6020562068918345,
+    "lng": -74.07057985940888,
+    "category": "salud"
+  },
+  {
+    "id": "biz_492",
+    "name": "Negocio 492",
+    "lat": 4.6272416632138045,
+    "lng": -74.08917597644239,
+    "category": "salud"
+  },
+  {
+    "id": "biz_493",
+    "name": "Negocio 493",
+    "lat": 4.608826347354494,
+    "lng": -74.06083342051882,
+    "category": "salud"
+  },
+  {
+    "id": "biz_494",
+    "name": "Negocio 494",
+    "lat": 4.600800466226475,
+    "lng": -74.12076333352327,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_495",
+    "name": "Negocio 495",
+    "lat": 4.612337631188527,
+    "lng": -74.0924025491824,
+    "category": "comida"
+  },
+  {
+    "id": "biz_496",
+    "name": "Negocio 496",
+    "lat": 4.583630298525048,
+    "lng": -74.0576715756807,
+    "category": "servicio"
+  },
+  {
+    "id": "biz_497",
+    "name": "Negocio 497",
+    "lat": 4.608922243539464,
+    "lng": -74.09884706252987,
+    "category": "salud"
+  },
+  {
+    "id": "biz_498",
+    "name": "Negocio 498",
+    "lat": 4.599117473421031,
+    "lng": -74.07348971296284,
+    "category": "comida"
+  },
+  {
+    "id": "biz_499",
+    "name": "Negocio 499",
+    "lat": 4.567153309400274,
+    "lng": -74.11396306166813,
+    "category": "tienda"
+  },
+  {
+    "id": "biz_500",
+    "name": "Negocio 500",
+    "lat": 4.556062710441554,
+    "lng": -74.10780282974648,
+    "category": "comida"
+  }
+]
