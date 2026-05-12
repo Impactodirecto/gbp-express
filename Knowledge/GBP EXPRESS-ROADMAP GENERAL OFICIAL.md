@@ -1196,3 +1196,143 @@ Ejemplos:\
 Citas realizadas vs programadas\
 Tiempos medios\
 Rendimiento diario
+
+** NORMA GENERAL DE EJECUCIÓN, TRAZABILIDAD Y CIERRE DE BLOQUES Y FASES
+
+A partir de esta fase, todo bloque y toda fase del proyecto deberán ejecutarse bajo una secuencia operativa obligatoria de control técnico, documental y trazabilidad Git. Ningún bloque ni ninguna fase se considerarán cerrados por el mero hecho de haber redactado contenido, creado archivos o completado una parte funcional. El cierre solo será válido cuando se hayan cumplido todos los requisitos de validación, documentación, versionado y restauración definidos en esta norma.
+
+** 1. Documentos obligatorios por bloque
+
+Antes de iniciar cualquier bloque deberá existir obligatoriamente un documento de planificación específico del bloque.
+
+Documento obligatorio de apertura de bloque:
+Plan de Desarrollo de Bloque
+
+Este documento deberá incluir como mínimo:
+Código y nombre del bloque
+Objetivo técnico y operativo
+Alcance exacto del bloque
+Archivos que se crearán o modificarán con su ruta exacta
+Función de cada archivo dentro del sistema
+Dependencias técnicas y documentales
+Criterios de validación del bloque
+Riesgos o restricciones si los hubiera
+
+Al cierre de cada bloque deberá emitirse obligatoriamente un documento de cierre técnico.
+
+Documento obligatorio de cierre de bloque:
+Infomap de Cierre de Bloque
+
+Este documento deberá recoger como mínimo:
+Resumen real de lo implementado
+Archivos creados o modificados
+Verificaciones realizadas
+Resultado real de tests, comprobaciones o validaciones aplicables
+Estado final del bloque
+Nombre exacto de la rama de restauración creada
+Commit real asociado al cierre, cuando corresponda
+Observaciones operativas necesarias para el siguiente bloque
+
+** 2. Documento obligatorio al cierre de fase
+
+Al cierre de cada fase deberá emitirse obligatoriamente un documento de cierre de fase.
+
+Documento obligatorio de cierre de fase:
+Infomap de Cierre de Fase
+
+Este documento deberá recoger como mínimo:
+Resumen consolidado de todos los bloques de la fase
+Estado final real de la fase
+Relación de entregables producidos
+Resultado de validaciones globales
+Rama oficial de restauración de la fase
+Commit o commits de referencia del hito cerrado
+Condiciones de apertura de la siguiente fase
+
+** 3. Secuencia obligatoria de trabajo por bloque
+
+La secuencia obligatoria de ejecución de cada bloque será la siguiente:
+
+Primero, redacción y validación del Plan de Desarrollo de Bloque
+
+Segundo, ejecución técnica o documental del bloque conforme al plan aprobado
+
+Tercero, verificación de los archivos creados o modificados
+
+Cuarto, ejecución de tests, comprobaciones o validaciones aplicables al bloque
+
+Quinto, revisión del estado de Git y confirmación exacta de los cambios realizados
+
+Sexto, commit del bloque con mensaje claro, coherente y trazable
+
+Séptimo, push de la rama de trabajo al remoto
+
+Octavo, creación de la rama de restauración del bloque como hito recuperable
+
+Noveno, verificación de la rama de restauración y obtención del commit real asociado
+
+Décimo, redacción del Infomap de Cierre de Bloque con datos reales, nunca estimados ni supuestos
+
+Ningún Infomap de cierre podrá redactarse antes de haber terminado la verificación real de Git, del commit y de la rama de restauración.
+
+** 4. Secuencia obligatoria de cierre de fase
+
+La secuencia obligatoria de cierre de cada fase será la siguiente:
+
+Primero, comprobación de que todos los bloques de la fase cuentan con su Plan de Desarrollo de Bloque y su Infomap de Cierre de Bloque correspondiente
+
+Segundo, verificación de que todos los bloques aplicables han sido comprobados y que sus tests o validaciones han sido superados
+
+Tercero, revisión global del estado del repositorio y confirmación de limpieza o estado controlado
+
+Cuarto, creación de la rama de restauración de fase como hito oficial recuperable
+
+Quinto, verificación de dicha rama y del commit asociado
+
+Sexto, redacción del Infomap de Cierre de Fase con los datos reales del cierre
+
+Séptimo, apertura de la nueva fase desde una base ya cerrada, verificada y restaurable
+
+** 5. Norma de commit y trazabilidad Git
+
+Todo bloque con cambios efectivos en repositorio deberá quedar reflejado mediante commit trazable.
+
+No se considerará un bloque correctamente cerrado si:
+No existe commit identificable del trabajo realizado
+No se ha verificado el estado de la rama
+No se ha realizado push de la rama de trabajo cuando proceda
+No se ha creado la rama de restauración correspondiente
+No se ha documentado el commit real en el cierre técnico cuando aplique
+
+Los mensajes de commit deberán ser claros, técnicos y coherentes con el contenido real del cambio.
+
+** 6. Norma de ramas de restauración
+
+Cada bloque cerrado deberá dejar una rama de restauración identificable por bloque y fase.
+
+Cada fase cerrada deberá dejar una rama de restauración identificable por fase.
+
+Estas ramas tendrán función de hito recuperable oficial del sistema y deberán verificarse antes de dar por cerrado el bloque o la fase.
+
+La rama de restauración no es opcional. Forma parte del cierre técnico obligatorio.
+
+** 7. Criterio oficial de cierre
+
+Un bloque o una fase no se considerarán cerrados hasta que se haya completado todo lo siguiente:
+
+Plan correspondiente redactado y validado cuando aplique
+Trabajo ejecutado
+Archivos verificados
+Tests o comprobaciones realizados con resultado satisfactorio cuando aplique
+Estado Git revisado
+Commit realizado cuando corresponda
+Push realizado cuando corresponda
+Rama de restauración creada
+Rama de restauración verificada
+Infomap de cierre redactado con datos reales del cierre
+
+Solo tras completar esa secuencia podrá declararse oficialmente cerrado un bloque o una fase.
+
+** 8. Aplicación de la norma
+
+Esta norma tendrá carácter obligatorio para todos los bloques y fases del proyecto a partir de su incorporación al Roadmap General. Cualquier excepción deberá ser explícitamente aprobada y documentada.
