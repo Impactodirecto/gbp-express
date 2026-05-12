@@ -17,7 +17,7 @@
     Paquetes de oferta: combinaciones cerradas de alcance, tiempos, precio y condiciones.\
     Glosario: sección final de cada documento con definiciones de términos usados.
 
-2.  FASE 0 – Estándar ISLL y cimientos\
+2.  BLOQUE 0 – Estándar ISLL y cimientos\
     Objetivo: establecer forma, claves y orden de trabajo para que todo el proyecto sea trazable y repetible.\
     Acciones: definir nomenclatura del proyecto y estructura de carpetas. emitir Directiva de Nomenclaturas. crear plantillas de cabecera y control de versiones. abrir Índice maestro y Diario de sesión. dejar plantilla del INF–TECDIA.\
     Listo cuando: índice y diario existen. directiva publicada en V001. plantillas listas. cabeceras ISLL validadas con ejemplo.\
@@ -26,12 +26,12 @@
     Duración estimada: 0,5 jornada.\
     Dependencias: ninguna.
 
-PV1 – Verificación de Fase 0\
+PV1 – Verificación de Bloque 0\
 Propósito: confirmar formato ISLL y orden operativo antes de producir materiales.\
 Criterios: dos documentos muestran título en mayúsculas y negrita con separación correcta. encabezado compacto con ítems en líneas separadas. claves con guiones medios y mayúsculas. control de versiones y nota presentes.\
 Listo cuando: aprobación registrada por Rafa en el Diario.
 
-2.  FASE 1 – Materiales base y operación interna (Día 1–2)\
+2.  BLOQUE 1 – Materiales base y operación interna (Día 1–2)\
     Objetivo: crear el paquete interno V001 para operar y vender sin improvisación.\
     Acciones: crear guía paso a paso 2–3 h. diseñar checklist de prospección y checklist de revisión de calidad. emitir propuesta modelo y contrato. crear factura modelo. preparar formularios de incorporación. preparar hoja de seguimiento de KPIs. definir estructura de landing y página de gracias. abrir plantilla de demo navegable. configurar GPT colaborativo interno con comandos del proyecto.\
     Listo cuando: cada pieza tiene objetivo, acciones, criterios de aceptación, evidencias y próximos pasos. índice actualizado con rutas y versiones. demo mínima bosquejada.\
@@ -40,12 +40,12 @@ Listo cuando: aprobación registrada por Rafa en el Diario.
     Duración estimada: 2 jornadas.\
     Dependencias: PV1 superado.
 
-PV2 – Verificación de Fase 1\
+PV2 – Verificación de Bloque 1\
 Propósito: asegurar que existen materiales completos y utilizables.\
 Criterios: todas las piezas V001 están emitidas y referenciadas en el índice. cada pieza incluye objetivo, acciones, criterios de aceptación, evidencias y próximos pasos. demo mínima lista.\
 Listo cuando: Rafa aprueba en el Diario con fecha.
 
-3.  FASE 2 – Copy V001, paquetes y esquema de activos (Día 3–5)\
+3.  BLOQUE 2 – Copy V001, paquetes y esquema de activos (Día 3–5)\
     Objetivo: preparar contenidos comerciales que conviertan y el plano de activos que los usa.\
     Acciones: redactar copy V001 de propuesta, landing, publicaciones, Q&A y mensajes tipo. definir paquetes V001 con alcance, límites, tiempos, precio, extras y mantenimiento. definir CTAs y enlaces UTM estándar. preparar activos visuales mínimos para demo. confeccionar el esquema de landing y el guion de la demo. crear documentos tácticos de venta: manual de evaluación y pre‑cierres, formulario de diagnóstico comercial, argumentario de objeciones y guion de descubrimiento de 12 minutos.\
     Listo cuando: copy y paquetes V001 aprobados y archivados en biblioteca. CTAs y UTM probados. esquema de landing y guion de demo cerrados. documentos tácticos emitidos V001.\
@@ -54,12 +54,12 @@ Listo cuando: Rafa aprueba en el Diario con fecha.
     Duración estimada: 2 jornadas.\
     Dependencias: PV2 superado.
 
-PV3 – Verificación de Fase 2\
+PV3 – Verificación de Bloque 2\
 Propósito: validar que el copy y los paquetes funcionan como pre‑cierre y que el plano de activos es coherente.\
 Criterios: tres propuestas piloto con feedback real y ajustes iterados. pre‑cierres y CTAs explícitos. preguntas de diagnóstico listas. variantes por nicho disponibles.\
 Listo cuando: aprobación registrada en el Diario con evidencias.
 
-4.  FASE 3 – GPT colaborativo y librerías por vertical (Día 5–6)\
+4.  BLOQUE 3 – GPT colaborativo y librerías por vertical (Día 5–6)\
     Objetivo: encapsular el conocimiento en prompts y bibliotecas para producir a velocidad.\
     Acciones: cargar comandos operativos del proyecto. generar prompts por vertical basados en copy V001 y paquetes. construir librería de textos por vertical. preparar respuestas tipo a reseñas y Q&A.\
     Listo cuando: prompts por vertical y librería V001 publicadas. generación de un paquete completo en 15 minutos en entorno de prueba.\
@@ -68,12 +68,12 @@ Listo cuando: aprobación registrada en el Diario con evidencias.
     Duración estimada: 1 jornada.\
     Dependencias: PV3 superado.
 
-PV4 – Verificación de Fase 3\
+PV4 – Verificación de Bloque 3\
 Propósito: probar en seco la generación completa con el asistente interno.\
 Criterios: paquete completo generado en ≤15 minutos. revisión de calidad sin críticos.\
 Listo cuando: evidencia guardada y aprobada en el Diario.
 
-5.  FASE 4 – Piloto interno y afinado (Día 6–7)\
+5.  BLOQUE 4 – Piloto interno y afinado (Día 6–7)\
     Objetivo: ejecutar el proceso de punta a punta y afinar tiempos y mensajes.\
     Acciones: simulación completa con un negocio ficticio y otro real de confianza sin contacto abierto. medir tiempos por tarea. ajustar guía paso a paso, copy y paquetes.\
     Listo cuando: guía ejecutable en 2–3 horas. materiales sin huecos. KPIs definidos y hoja de seguimiento operativa.\
@@ -82,12 +82,12 @@ Listo cuando: evidencia guardada y aprobada en el Diario.
     Duración estimada: 1 jornada.\
     Dependencias: PV4 superado.
 
-PV5 – Verificación de Fase 4\
+PV5 – Verificación de Bloque 4\
 Propósito: asegurar preparación real para campo.\
 Criterios: tiempos dentro de 2–3 horas. materiales completos y coherentes. KPIs de construcción y de salida definidos.\
 Listo cuando: aprobación en Diario y actualización de Índice.
 
-6.  FASE 5 – Salida al mercado controlada (Día 8–10)\
+6.  BLOQUE 5 – Salida al mercado controlada (Día 8–10)\
     Objetivo: validar conversión con alcance limitado y bajo riesgo.\
     Acciones: realizar diez auditorías dirigidas con el checklist. enviar tres propuestas a contactos propios o referidos. documentar objeciones y cerrar iteraciones menores.\
     Listo cuando: al menos una venta cerrada o dos demos cualificadas con interés explícito. materiales actualizados a V001–ACT tras los aprendizajes.\
@@ -96,7 +96,7 @@ Listo cuando: aprobación en Diario y actualización de Índice.
     Duración estimada: 2–3 jornadas.\
     Dependencias: PV5 superado.
 
-PV6 – Verificación de Fase 5 (apertura a escalado)\
+PV6 – Verificación de Boque 5 (apertura a escalado)\
 Propósito: decidir si se abre canal orgánico amplio y preparación de anuncios.\
 Criterios: al menos un cierre y entrega conforme a guía. ratio de respuesta a auditorías ≥ 20 %. materiales sin pendientes críticos.\
 Listo cuando: decisión tomada y registrada en Diario; si procede, se abre proyecto paralelo de escalado.
