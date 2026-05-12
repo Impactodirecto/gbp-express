@@ -48,3 +48,5 @@ Thumbs.db
 
 # Tauri
 src-tauri/target/
+apps/desktop/src-tauri/target/
+**/target/
